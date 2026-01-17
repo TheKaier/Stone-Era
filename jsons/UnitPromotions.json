@@ -1,0 +1,485 @@
+[
+    
+    {
+        "name": "[Military Formation] I",
+        "uniques": [
+        "Only available <for [Dense] units>",
+        "[+7]% Strength <when above [25] HP>",
+        "[+7]% Strength <when above [50] HP>",
+        "[+7]% Strength <when above [75] HP>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 1,
+        "row": 1
+    },
+    {
+        "name": "[Military Formation] II",
+        "prerequisites": ["[Military Formation] I"],
+        "uniques": [
+        "Only available <for [Dense] units>",
+        "[+7]% Strength <when above [33] HP>",
+        "[+7]% Strength <when above [66] HP>",
+        "[+7]% Strength <when above [75] HP>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 1,
+        "row": 2
+    },
+    {
+        "name": "[Formation Shift] I",
+        "uniques": [
+        "Only available <for [Dense] units>",
+        "[+7]% Strength <when below [25] HP>",
+        "[+7]% Strength <when below [50] HP>",
+        "[+7]% Strength <when below [75] HP>",
+        
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 2,
+        "row": 1
+    },
+    {
+        "name": "[Formation Shift] II",
+        "prerequisites": ["[Formation Shift] I"],
+        "uniques": [
+        "Only available <for [Dense] units>",
+        "[+7]% Strength <when below [33] HP>",
+        "[+7]% Strength <when below [66] HP>",
+        "[+7]% Strength <when below [75] HP>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 2,
+        "row": 2
+    },
+    {
+        "name": "[Drill] I",
+        "uniques": [
+        "Only available <for [March] units>",
+        "[+10]% Strength <when fighting in [Rough terrain] tiles>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 3,
+        "row": 1
+    },
+    {
+        "name": "[Drill] II",
+        "prerequisites": ["[Drill] I"],
+        "uniques": [
+        "Only available <for [March] units>",
+        "[+10]% Strength <when fighting in [Rough terrain] tiles>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 3,
+        "row": 2
+    },
+    {
+        "name": "[Healing] I",
+        "uniques": [
+        "Only available <for [March] units>",
+        "All adjacent units heal [+5] HP when healing",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 4,
+        "row": 1
+    },
+    {
+        "name": "[Healing] II",
+        "prerequisites": ["[Healing] I"],
+        "uniques": [
+        "Only available <for [March] units>",
+        "[+5] HP when healing <in [Foreign Land] tiles>",
+        "All adjacent units heal [+5] HP when healing",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 4,
+        "row": 2
+    },
+    {
+        "name": "[Reconnaissance] I",
+        "uniques": [
+        "Only available <for [Loose] units>",
+        "[+1] Sight",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 5,
+        "row": 1
+    },
+    {
+        "name": "[Reconnaissance] II",
+        "prerequisites": ["[Reconnaissance] I"],
+        "uniques": [
+        "Only available <for [Loose] units>",
+        "[+1] Sight",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 5,
+        "row": 2
+    },
+    {
+        "name": "[Survival] I",
+        "uniques": [
+        "Only available <for [Loose] units>",
+        "[+5] HP when healing <in [Foreign Land] tiles>",
+        "[+10]% Strength <when defending> <in [Foreign Land] tiles>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 6,
+        "row": 1
+    },
+    {
+        "name": "[Survival] II",
+        "prerequisites": ["[Survival] I"],
+        "uniques": [
+        "Only available <for [Loose] units>",
+        "[+20]% Strength <when defending>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 6,
+        "row": 2
+    },
+    {
+        "name": "[Cooperation] I",
+        "uniques": [
+        "Only available <for [Mobile] units>",
+        "[+50]% to Flank Attack bonuses",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 7,
+        "row": 1
+    },
+    {
+        "name": "[Cooperation] II",
+        "prerequisites": ["[Cooperation] I"],
+        "uniques": [
+        "Only available <for [Mobile] units>",
+        "[+50]% to Flank Attack bonuses",
+        "[+10]% Strength <when attacking>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 7,
+        "row": 2
+    },
+    {
+        "name": "[Guerrilla Warfare] I",
+        "uniques": [
+        "Only available <for [Mobile] units>",
+        "Can move after attacking",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 8,
+        "row": 1
+    },
+    {
+        "name": "[Guerrilla Warfare] II",
+        "prerequisites": ["[Guerrilla Warfare] I"],
+        "uniques": [
+        "Only available <for [Mobile] units>",
+        "[+15]% Strength <when fighting in [Open terrain] tiles>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 8,
+        "row": 2
+    },
+    {
+        "name": "[Cover] I",
+        "uniques": [
+        "Only available <for [Artillery] units>",
+        "[+20]% Strength <vs [Ranged] units> <when defending>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 9,
+        "row": 1
+    },
+    {
+        "name": "[Cover] II",
+        "prerequisites": ["[Cover] I"],
+        "uniques": [
+        "Only available <for [Artillery] units>",
+        "[+20]% Strength <vs [Ranged] units> <when defending>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 9,
+        "row": 2
+    },
+    {
+        "name": "[Focus Fire] I",
+        "uniques": [
+        "Only available <for [Artillery] units>",
+        "[+33]% Strength <vs cities> <when attacking>",
+        "[+33]% Strength <vs [Artillery] units> <when attacking>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 10,
+        "row": 1
+    },
+    {
+        "name": "[Focus Fire] II",
+        "prerequisites": ["[Focus Fire] I"],
+        "uniques": [
+        "Only available <for [Artillery] units>",
+        "[+33]% Strength <vs cities> <when attacking>",
+        "[+33]% Strength <vs [Artillery] units> <when attacking>",
+        ],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 10,
+        "row": 2
+    },
+    /*{
+        "name": "[Chain Combo] I",
+        "uniques": [
+        "Only available <for [All] units>",],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 11,
+        "row": 1
+    },
+    {
+        "name": "[Chain Combo] II",
+        "prerequisites": ["[Chain Combo] I"],
+        "uniques": [
+        "Only available <for [All] units>",],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 11,
+        "row": 2
+    },
+    {
+        "name": "[Bombardment] I",
+        "uniques": [
+        "Only available <for [All] units>",],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 12,
+        "row": 1
+    },
+    {
+        "name": "[Bombardment] II",
+        "prerequisites": ["[Bombardment] I"],
+        "uniques": [
+        "Only available <for [All] units>",],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 12,
+        "row": 2
+    },
+    {
+        "name": "[Volley] I",
+        "uniques": [
+        "Only available <for [All] units>",],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 13,
+        "row": 1
+    },
+    {
+        "name": "[Volley] II",
+        "prerequisites": ["[Volley] I"],
+        "uniques": [
+        "Only available <for [All] units>",],
+        "unitTypes": ["March","Mobile","Artillery","Vessel"],
+        "column": 13,
+        "row": 2
+    },*/
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    {
+		"name": "[Training] I",//训练I
+		"uniques": [
+		"[This Unit] heals [20] HP <for [0] movement> <[1] times>",
+		],
+        "column": 14,
+        "row": 1
+	},
+    {
+		"name": "[Training] II",//训练II
+		"uniques": [
+		"[+10]% Strength",
+		],
+        "column": 14,
+        "row": 2
+	},
+    {
+		"name": "[Training] III",//训练III
+		"uniques": [
+		"[This Unit] heals [30] HP <for [0] movement> <[1] times>",
+		"[+10]% Strength",
+		],
+        "column": 14,
+        "row": 3
+	},
+    
+    
+    
+    
+    
+    
+    
+    {
+		"name": "Regular",//常备
+		"uniques": [
+		//"[+10]% Strength",
+		"[This Unit] loses the [Conscript] promotion <hidden from users>",
+		"[This Unit] loses the [Elite] promotion <hidden from users>",
+		],
+        "column": 15,
+        "row": 1
+	},
+    {
+		"name": "Conscript",//征召
+		"uniques": [
+		//"[+10]% Strength",
+		"[-25]% XP gained from combat",
+		"[This Unit] loses the [Regular] promotion <hidden from users>",
+		"[This Unit] loses the [Elite] promotion <hidden from users>",
+		],
+        "column": 15,
+        "row": 2
+	},
+    {
+		"name": "Elite",//精英
+		"uniques": [
+		//"[+10]% Strength",
+		"[+25]% XP gained from combat",
+		"[+15]% Strength <vs [Conscript] units>",
+		"[This Unit] loses the [Regular] promotion <hidden from users>",
+		"[This Unit] loses the [Conscript] promotion <hidden from users>",
+		],
+        "column": 15,
+        "row": 3
+	},
+    
+    
+    
+    {
+		"name": "Momentum",//锐气
+		"uniques": [
+		"[+10]% Strength <when above [90] HP>",
+		],
+	},
+    {
+		"name": "Son of the Wilds",//荒野之子
+		"uniques": [
+		"[+5] HP when healing",
+		"[+20]% Strength <vs [Barbarians] units>",
+		"[+1] Sight",
+		],
+	},
+    {
+		"name": "Convalescence",//疗养
+		"uniques": [
+		"[This Unit] heals [2] HP <when below [66] HP> <upon turn end>",
+		],
+	},
+	{
+		"name": "Crystal Protection",//晶石防护
+		"uniques": [
+		"[This Unit] heals [5] HP <upon losing at least [1] HP in a single attack>",
+		"[This Unit] loses the [Crystal Protection] promotion <upon losing at least [20] HP in a single attack>",
+		],
+	},
+	{
+		"name": "Crimson Gold Protection",//赤金防护
+		"uniques": [
+		"[This Unit] heals [15] HP <upon losing at least [1] HP in a single attack>",
+		"[This Unit] loses the [Crimson Gold Protection] promotion <upon turn end>",
+		],
+	},
+	{
+		"name": "Gold Jade Protection",//金玉防护
+		"uniques": [
+		"[This Unit] heals [10] HP <upon losing at least [1] HP in a single attack>",
+		"[This Unit] loses the [Gold Jade Protection] promotion <upon losing at least [25] HP in a single attack>",
+		],
+	},
+	{
+		"name": "Blue Crystal Protection",//蓝晶防护
+		"uniques": [
+		"[This Unit] heals [5] HP <upon turn end>",
+		"[+1] Movement",
+		"[This Unit] loses the [Blue Crystal Protection] promotion <when above [75] HP> <upon turn start>",
+		],
+	},
+	
+	
+	
+	
+	
+    {
+    "name": "Suppression",//压制
+    "uniques": [
+    "[-1] Movement",
+    ],
+    },
+    {
+    "name": "Flaming",//燃烧
+    "uniques": [
+    "[This Unit] takes [7] damage <upon turn end>",
+    ],
+    },
+	{
+    "name": "Vulnerability",//易伤
+    "uniques": [
+    "[This Unit] takes [2] damage <upon losing at least [20] HP in a single attack>",
+    ],
+    },
+    
+    {
+    "name": "Web Bind",//蛛丝束缚
+    "uniques": [
+    "[-10]% Strength",
+    ],
+    },
+    {
+    "name": "Stun",//眩晕
+    "uniques": [
+    "[-1] Sight",
+    "[-5]% Strength",
+    ],
+    },
+    {
+    "name": "Bleed",//流血
+    "uniques": [
+    "[This Unit] takes [2] damage <upon turn end>",
+    ],
+    },
+    {
+    "name": "Boarding Action", //接弦
+    "uniques": [
+    "Cannot move",
+    ],
+    },
+    {
+    "name": "Critical Wound",//重伤
+    "uniques": [
+    "[This Unit] takes [4] damage <upon losing at least [25] HP in a single attack>",
+    ],
+    },
+    {
+    "name": "Restraint",//牵制
+    "uniques": [
+    "[-1] Movement",
+    ],
+    },
+    
+    
+    
+    
+    
+    
+    
+    
+	
+]

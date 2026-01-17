@@ -1,0 +1,508 @@
+[
+    /*Rock Line = 岩系
+Plant Line = 植物系
+Aquatic Line = 水生系
+Animal Line = 动物系
+Hunting Line = 捕猎系
+Soil Tilling Line = 培土系
+Rock Breaking Line = 碎岩系
+Metal = 金属
+    */
+    
+    
+    {
+		"name": "Blind Fish",//无目鱼
+		"resourceType": "Bonus",
+		"revealedBy": "Shipbuilding",
+		"terrainsCanBeFoundOn": ["Underground Sea"],
+		"food": 1,
+		"improvedBy": ["Fishery"],
+		"improvementStats": {"food": 2},
+		"uniques": [
+		"Aquatic Line",
+		"Animal Line",
+		"Generated on every [15] tiles <in [Underground Sea] tiles>",
+					]
+	},
+	{
+		"name": "Glow Algae",//微光藻
+		"resourceType": "Bonus",
+		"revealedBy": "Shipbuilding",
+		"terrainsCanBeFoundOn": ["Underground Sea"],
+		"food": 1,
+		"improvedBy": ["Fishery"],
+		"improvementStats": {"food": 2},
+		"uniques": [
+		"Aquatic Line",
+		"Plant Line",
+		"Generated on every [15] tiles <in [Underground Sea] tiles>",
+					]
+	},
+	{
+		"name": "Softshell Crab",//软壳蟹
+		"resourceType": "Bonus",
+		"revealedBy": "Shipbuilding",
+		"terrainsCanBeFoundOn": ["Underground Sea"],
+		"food": 1,
+		"improvedBy": ["Fishery"],
+		"improvementStats": {"production": 2},
+		"uniques": [
+		"Aquatic Line",
+		"Animal Line",
+		"Generated on every [15] tiles <in [Underground Sea] tiles>",
+					]
+	},
+	{
+		"name": "Yellow Rock Deer",//黄岩鹿
+		"resourceType": "Bonus",
+		"revealedBy": "Hunting",
+		"terrainsCanBeFoundOn": ["Gemstone Grove","Mushroom Forest","Underground Wasteland"],
+		//"food": 1,
+		"improvedBy": ["Pasture"],
+		"improvementStats": {"production": 1,"food": 1},
+		"uniques": [
+		"Hunting Line",
+		"Animal Line",
+		"Generated on every [20] tiles <in [{Featureless} {Underground Wasteland}] tiles>",
+					"Generated on every [15] tiles <in [Gemstone Grove] tiles>",
+					"Generated on every [15] tiles <in [Mushroom Forest] tiles>",
+					]
+	},
+	{
+		"name": "Meat Spider",//肉蛛
+		"resourceType": "Bonus",
+		"revealedBy": "Hunting",
+		"terrainsCanBeFoundOn": ["Mushroom Forest","Stalactite Cluster","Cave Zone"],
+		//"food": 1,
+		"improvedBy": ["Pasture"],
+		"improvementStats": {"food": 2},
+		"uniques": [
+		"Hunting Line",
+		"Animal Line",
+		"Generated on every [20] tiles <in [{Featureless} {Cave Zone}] tiles>",
+					"Generated on every [15] tiles <in [Mushroom Forest] tiles>",
+					"Generated on every [15] tiles <in [Stalactite Cluster] tiles>",
+					"Provides [2] [War Spider] <in cities with a [Animal Pen]>",
+					"Provides [1] [War Spider] <in cities with a [Arena]>",
+					
+					
+					]
+	},
+	{
+		"name": "Giant Rock Worm",//巨岩虫
+		"resourceType": "Bonus",
+		"revealedBy": "Rock Breaking",
+		"terrainsCanBeFoundOn": ["Mushroom Forest","Stalactite Cluster","Cave Zone"],
+		//"food": 1,
+		"improvedBy": ["Quarry","Mine"],
+		"improvementStats": {"production": 2},
+		"uniques": [
+		"Rock Breaking Line",
+		"Animal Line",
+		
+		"Generated on every [20] tiles <in [{Featureless} {Cave Zone}] tiles>",
+					"Generated on every [15] tiles <in [Mushroom Forest] tiles>",
+					"Generated on every [15] tiles <in [Stalactite Cluster] tiles>",
+					"Provides [2] [Rock Worm] <in cities with a [Animal Pen]>",
+					"Provides [1] [Rock Worm] <in cities with a [Arena]>",
+					]
+	},
+	{
+		"name": "Burrowing Rat",//掘土鼠
+		"resourceType": "Bonus",
+		"revealedBy": "Rock Breaking",
+		"terrainsCanBeFoundOn": ["Underground Wasteland","Cave Zone"],
+		//"food": 1,
+		"improvedBy": ["Quarry","Mine"],
+		"improvementStats": {"production": 1,"food": 1},
+		"uniques": [
+		"Rock Breaking Line",
+		"Animal Line",
+		"Generated on every [20] tiles <in [{Featureless} {Cave Zone}] tiles>",
+					"Generated on every [15] tiles <in [{Featureless} {Cave Zone}] tiles>",
+					]
+	},
+	{
+		"name": "Glow Berry",//荧光浆果
+		"resourceType": "Bonus",
+		"revealedBy": "Soil Tilling",
+		"terrainsCanBeFoundOn": ["Cave Zone","Brittle Rock"],
+		"gold": 1,
+		"improvedBy": ["Rubble Farm"],
+		"improvementStats": {"food": 1},
+		"uniques": [
+		"Soil Tilling Line",
+		"Plant Line",
+		"Generated on every [15] tiles <in [Cave Zone] tiles>",
+		"Generated on every [15] tiles <in [Brittle Rock] tiles>",
+		
+					]
+	},
+	{
+		"name": "Earthenrock Fruit",//土岩果
+		"resourceType": "Bonus",
+		"revealedBy": "Soil Tilling",
+		"terrainsCanBeFoundOn": ["Cave Zone","Brittle Rock"],
+		"gold": 1,
+		"improvedBy": ["Rubble Farm"],
+		"improvementStats": {"production": 1},
+		"uniques": [
+		"Soil Tilling Line",
+		"Plant Line",
+		"Generated on every [15] tiles <in [Cave Zone] tiles>",
+		"Generated on every [15] tiles <in [Brittle Rock] tiles>",
+		
+					]
+	},
+	{
+		"name": "Whiteleaf Wheat",//白叶麦
+		"resourceType": "Bonus",
+		"revealedBy": "Soil Tilling",
+		"terrainsCanBeFoundOn": ["Cave Zone","Underground Wasteland"],
+		"gold": 1,
+		"improvedBy": ["Rubble Farm"],
+		"improvementStats": {"food": 1},
+		"uniques": [
+		"Soil Tilling Line",
+		"Plant Line",
+		"Generated on every [15] tiles <in [Cave Zone] tiles>",
+		"Generated on every [15] tiles <in [Underground Wasteland] tiles>",
+		
+					]
+	},
+	
+	
+	
+	
+	
+	
+	{
+		"name": "Glimmer Fish",//微光鱼
+		"resourceType": "Luxury",
+		"revealedBy": "Compass",
+		"terrainsCanBeFoundOn": ["Underground Sea"],
+		"gold": 2,
+		"improvedBy": ["Fishery"],
+		"improvementStats": {"production": 1,"food": 1},
+		"uniques": [
+		"Aquatic Line",
+		"Animal Line",
+		
+		"Generated with weight [40] <in [Underground Sea] Regions>",
+					"Generated near City States with weight [15]",
+					]
+	},
+	{
+		"name": "Gold-Crush Algae",//碎金藻
+		"resourceType": "Luxury",
+		"revealedBy": "Compass",
+		"terrainsCanBeFoundOn": ["Underground Sea"],
+		"gold": 2,
+		"improvedBy": ["Fishery"],
+		"improvementStats": {"production": 2},
+		"uniques": [
+		"Aquatic Line",
+		"Plant Line",
+		"Generated with weight [40] <in [Underground Sea] Regions>",
+					"Generated near City States with weight [15]",
+					]
+	},
+	{
+		"name": "Crystal Crab",//晶蟹
+		"resourceType": "Luxury",
+		"revealedBy": "Compass",
+		"terrainsCanBeFoundOn": ["Underground Sea"],
+		"gold": 2,
+		"improvedBy": ["Fishery"],
+		"improvementStats": {"production": 2},
+		"uniques": [
+		"Aquatic Line",
+		"Animal Line",
+		"Generated with weight [40] <in [Underground Sea] Regions>",
+					"Generated near City States with weight [15]",
+					]
+	},
+	{
+		"name": "Golden-Horned Deer",//金角鹿
+		"resourceType": "Luxury",
+		"revealedBy": "Animal Domestication",
+		"terrainsCanBeFoundOn": ["Gemstone Grove","Mushroom Forest","Underground Wasteland"],
+		"gold": 2,
+		"improvedBy": ["Pasture"],
+		"improvementStats": {"food": 1},
+		"uniques": [
+		"Hunting Line",
+		"Animal Line",
+					"Generated with weight [5] <in [Underground Wasteland] Regions>",
+					"Generated with weight [10] <in [Gemstone Grove] Regions>",
+					"Generated with weight [10] <in [Mushroom Forest] Regions>",
+					"Generated near City States with weight [15]",
+					]
+	},
+	{
+		"name": "Thick-Shelled Spider",//厚壳蛛
+		"resourceType": "Luxury",
+		"revealedBy": "Animal Domestication",
+		"terrainsCanBeFoundOn": ["Cave Zone","Mushroom Forest","Stalactite Cluster"],
+		"gold": 1,
+		"improvedBy": ["Pasture"],
+		"improvementStats": {"production": 1,"food": 1},
+		"uniques": [
+		"Hunting Line",
+		"Animal Line",
+					"Generated with weight [10] <in [Stalactite Cluster] Regions>",
+					"Generated with weight [5] <in [Cave Zone] Regions>",
+					"Generated with weight [10] <in [Mushroom Forest] Regions>",
+					"Generated near City States with weight [15]",
+					"Provides [2] [War Spider] <in cities with a [Animal Pen]>",
+					"Provides [1] [War Spider] <in cities with a [Arena]>",
+					]
+	},
+	{
+		"name": "Golden Rock Worm",//金岩虫
+		"resourceType": "Luxury",
+		"revealedBy": "Mineralogy",
+		"terrainsCanBeFoundOn": ["Cave Zone","Gemstone Grove","Stalactite Cluster"],
+		"gold": 2,
+		"improvedBy": ["Mine"],
+		"improvementStats": {"production": 2},
+		"uniques": [
+		"Rock Breaking Line",
+		"Animal Line",
+					"Generated with weight [10] <in [Stalactite Cluster] Regions>",
+					"Generated with weight [5] <in [Cave Zone] Regions>",
+					"Generated with weight [10] <in [Gemstone Grove] Regions>",
+					"Generated near City States with weight [15]",
+					"Provides [2] [Rock Worm] <in cities with a [Animal Pen]>",
+					"Provides [1] [Rock Worm] <in cities with a [Arena]>",
+					]
+	},
+	{
+		"name": "Black-Gold Rat",//黑金鼠
+		"resourceType": "Luxury",
+		"revealedBy": "Mineralogy",
+		"terrainsCanBeFoundOn": ["Cave Zone","Underground Wasteland"],
+		"gold": 1,
+		"improvedBy": ["Mine"],
+		"improvementStats": {"food": 2},
+		"uniques": [
+		"Rock Breaking Line",
+		"Animal Line",
+					"Generated with weight [10] <in [Underground Wasteland] Regions>",
+					"Generated with weight [10] <in [Cave Zone] Regions>",
+					"Generated near City States with weight [15]",
+					]
+	},
+	
+	
+	
+	
+	
+	
+	{
+		"name": "War Spider",//战蛛
+		"resourceType": "Strategic",
+		"revealedBy": "Animal Domestication",
+		"uniques": [
+		//"Cannot be traded"//不能交易
+		//"Stockpiled"//库存
+		//"Not shown on world screen",//不显示
+		]
+	},
+	{
+		"name": "Rock Worm",//岩虫
+		"resourceType": "Strategic",
+		"revealedBy": "Animal Domestication",
+		"uniques": [
+		//"Cannot be traded"//不能交易
+		//"Stockpiled"//库存
+		//"Not shown on world screen",//不显示
+		]
+	},
+	{
+		"name": "Gem",//宝石
+		"resourceType": "Luxury",
+		"uniques": [
+		//"Cannot be traded"//不能交易
+		//"Stockpiled"//库存
+		//"Not shown on world screen",//不显示
+		]
+	},
+	{
+		"name": "Varicolored Mushroom",//宝石
+		"resourceType": "Luxury",
+		"uniques": [
+		//"Cannot be traded"//不能交易
+		//"Stockpiled"//库存
+		//"Not shown on world screen",//不显示
+		]
+	},
+	{
+		"name": "Large Stalactite",//大钟乳石
+		"resourceType": "Luxury",
+		"uniques": [
+		//"Cannot be traded"//不能交易
+		//"Stockpiled"//库存
+		//"Not shown on world screen",//不显示
+		]
+	},
+	{
+		"name": "Crimson Gold",
+		"resourceType": "Strategic",
+		"revealedBy": "Mineralogy",
+		"terrainsCanBeFoundOn": ["Underground Wasteland","Cave Zone"],
+		"production": 1,
+		"improvedBy": ["Mine"],
+		"improvementStats": {"production": 1},
+		"uniques": [
+		"Metal",
+		"Guaranteed with Strategic Balance resource option",
+					"Generated with weight [45] <in [{Featureless} {Underground Wasteland}] tiles>",
+					"Generated with weight [25] <in [{Featureless} {Cave Zone}] tiles>",
+					"Minor deposits generated with weight [10] <in [{Featureless} {Underground Wasteland}] tiles>",
+					"Minor deposits generated with weight [10] <in [{Featureless} {Cave Zone}] tiles>"],
+		"majorDepositAmount": {"sparse": 6, "default": 8, "abundant": 10},
+		"minorDepositAmount": {"sparse": 3, "default": 4, "abundant": 5}
+	},
+	{
+		"name": "Gold Jade",
+		"resourceType": "Strategic",
+		"revealedBy": "Mineralogy",
+		"terrainsCanBeFoundOn": ["Brittle Rock","Cave Zone"],
+		"production": 1,
+		"improvedBy": ["Mine"],
+		"improvementStats": {"gold": 2},
+		"uniques": [
+		"Metal",
+		"Guaranteed with Strategic Balance resource option",
+					"Generated with weight [45] <in [{Featureless} {Brittle Rock}] tiles>",
+					"Generated with weight [25] <in [{Featureless} {Cave Zone}] tiles>",
+					"Minor deposits generated with weight [10] <in [{Featureless} {Brittle Rock}] tiles>",
+					"Minor deposits generated with weight [10] <in [{Featureless} {Cave Zone}] tiles>"],
+		"majorDepositAmount": {"sparse": 4, "default": 5, "abundant": 6},
+		"minorDepositAmount": {"sparse": 2, "default": 3, "abundant": 4}
+	},
+	{
+		"name": "Blue Crystal",
+		"resourceType": "Strategic",
+		"revealedBy": "Mineralogy",
+		"terrainsCanBeFoundOn": ["Brittle Rock","Cave Zone"],
+		"gold": 2,
+		"improvedBy": ["Mine"],
+		"improvementStats": {"production": 1},
+		"uniques": [
+		"Metal",
+		"Guaranteed with Strategic Balance resource option",
+					"Generated with weight [25] <in [{Featureless} {Brittle Rock}] tiles>",
+					"Generated with weight [45] <in [{Featureless} {Cave Zone}] tiles>",
+					"Minor deposits generated with weight [10] <in [{Featureless} {Brittle Rock}] tiles>",
+					"Minor deposits generated with weight [10] <in [{Featureless} {Cave Zone}] tiles>"],
+		"majorDepositAmount": {"sparse": 4, "default": 5, "abundant": 6},
+		"minorDepositAmount": {"sparse": 2, "default": 3, "abundant": 4}
+	},
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	{
+		"name": "Reserve Forces",//预备役
+		"resourceType": "Strategic",
+		"revealedBy": "Currency",
+		"uniques": [
+		"Cannot be traded"//不能交易
+		"Stockpiled"//库存
+		//"Not shown on world screen",//不显示
+		]
+	},
+	{
+		"name": "Reserve Max",//预备役上限
+		"resourceType": "Strategic",
+		"revealedBy": "Currency",
+		"uniques": [
+		"Cannot be traded"//不能交易
+		//"Stockpiled"//库存
+		//"Not shown on world screen",//不显示
+		]
+	},
+	{
+		"name": "Reserve Size",//预备役规模
+		"resourceType": "Strategic",
+		"revealedBy": "Currency",
+		"uniques": [
+		"Cannot be traded"//不能交易
+		//"Stockpiled"//库存
+		"Not shown on world screen",//不显示
+		]
+	},
+	{
+		"name": "Cities point",//城市证明
+		"resourceType": "Strategic",
+		"uniques": [
+		"Cannot be traded"//不能交易
+		//"Stockpiled"//库存
+		"Not shown on world screen",//不显示
+		]
+	},
+	/*
+	Volunteer Military System = 志愿兵役制
+Conscription System = 义务兵役制
+Compulsory Conscription System = 强制兵役制
+Training Reserve = 训练预备役
+Recruitment Exemption = 征召豁免
+Reserve Forces = 预备役
+	*/
+	
+	
+	
+	
+/*Gem = 宝石
+Varicolored Mushroom = 异色菇
+Large Stalactite = 大钟乳石
+Crimson Gold = 赤金
+Gold Jade = 金玉
+Blue Crystal = 蓝晶
+Medicinal Herb = 药草
+
+
+Bone-Rock Deer = 骨岩鹿
+Rotblood Spider = 腐血蛛
+Starlight Algae = 星光藻
+Fossil Wasteland Worm = 化石荒虫
+Glacier Crystal Crab = 冰川晶蟹
+Flame Berry = 火焰浆果
+	
+	Rubble Farm = 碎石农场
+Quarry = 采石场
+Well = 水井
+Mine = 矿井
+Pasture = 牧场
+Fishery = 渔场
+Gem Workshop = 宝石作坊
+Mushroom Logging Site = 伐菇场
+Stalactite Workshop = 钟乳石作坊
+	
+	
+	
+	Underground Wasteland = 地下荒地
+Cave Zone = 洞穴区
+Brittle Rock = 松脆岩石
+Rock = 岩石
+Underground Sea = 地下海
+Underground Lake = 地下湖
+Gemstone Grove = 宝石树林
+Mushroom Forest = 蘑菇林
+Stalactite Cluster = 石钟乳丛
+Mossy Ground = 苔藓地*/
+]
+
+
+
+
+
+

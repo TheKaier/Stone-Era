@@ -1,0 +1,217 @@
+[
+	//Spectator
+	{
+		"name": "Spectator",
+		"outerColor": [255,255,255]
+//		"innerColor": [255,255,255]
+
+	},
+/*
+Dragon = 龙人
+Feather = 羽人
+Stone = 石人
+Orcs = 兽人
+Merfolk = 鲛人
+*/
+	{
+		"name": "Dragon",
+		"leaderName": "Leader",
+		"adjective": [""],
+		//"startBias": ["air"],
+		//"preferredVictoryType": "Diplomatic",
+		//"favoredReligion": "Humanism",
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		"neutralHello": "",
+		"hateHello": "",
+		"tradeRequest": "",
+		"outerColor": [146, 22, 8],
+		"innerColor": [255, 215, 55],
+		"style": "",
+		"uniqueName": "",
+		"uniques": [
+		//"Discover [Hunting]",
+		"Discover [Soil Tilling]",
+		"Discover [Writing]",
+		"Discover [Archery]",
+		//"Discover [Rock Breaking]",
+		
+		],
+		"cities": [
+			"[Dragon] [City]",
+		]
+	},
+	{
+		"name": "Feather",//羽
+		"leaderName": "Leader",
+		"adjective": [""],
+		//"startBias": ["air"],
+		//"preferredVictoryType": "Diplomatic",
+		//"favoredReligion": "Humanism",
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		"neutralHello": "",
+		"hateHello": "",
+		"tradeRequest": "",
+		"outerColor": [255, 255, 255],
+		"innerColor": [184, 0, 0],
+		"style": "",
+		"uniqueName": "",
+		"uniques": [
+		"Discover [Hunting]",
+		"Discover [Soil Tilling]",
+		//"Discover [Writing]",
+		"Discover [Archery]",
+		//"Discover [Rock Breaking]",
+		//"[+1 Gold] per [2] population [in all cities]",
+		],
+		"cities": [
+			"[Feather] [City]",
+		]
+	},
+	{
+		"name": "Stone",
+		"leaderName": "Leader",
+		"adjective": [""],
+		//"startBias": ["air"],
+		//"preferredVictoryType": "Diplomatic",
+		//"favoredReligion": "Humanism",
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		"neutralHello": "",
+		"hateHello": "",
+		"tradeRequest": "",
+		"outerColor": [184, 0, 0],
+		"innerColor": [0, 0, 0],
+		"style": "",
+		"uniqueName": "",
+		"uniques": [
+		//"Discover [Hunting]",
+		//"Discover [Soil Tilling]",
+		"Discover [Writing]",
+		"Discover [Archery]",
+		"Discover [Rock Breaking]",
+		],
+		"cities": [
+			"[Stone] [City]",
+		]
+	},
+	{
+		"name": "Orcs",
+		"leaderName": "Leader",
+		"adjective": [""],
+		//"startBias": ["air"],
+		//"preferredVictoryType": "Diplomatic",
+		//"favoredReligion": "Humanism",
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		"neutralHello": "",
+		"hateHello": "",
+		"tradeRequest": "",
+		"outerColor": [239, 180, 0],
+		"innerColor": [0, 0, 0],
+		"style": "",
+		"uniqueName": "",
+		"uniques": [
+		"Discover [Hunting]",
+		"Discover [Soil Tilling]",
+		//"Discover [Writing]",
+		//"Discover [Archery]",
+		"Discover [Rock Breaking]",
+		//"[+1 Production] from every [Strategic resource]",
+		],
+		"cities": [
+			"[Orcs] [City]",
+		]
+	},
+	{
+		"name": "Merfolk",//鲛人
+		"leaderName": "Leader",
+		"adjective": [""],
+		//"startBias": ["air"],
+		//"preferredVictoryType": "Diplomatic",
+		//"favoredReligion": "Humanism",
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		"neutralHello": "",
+		"hateHello": "",
+		"tradeRequest": "",
+		"outerColor": [28,51,119],
+        "innerColor": [255,255,255],
+		"style": "",
+		"uniqueName": "",
+		"uniques": [
+		"Discover [Hunting]",
+		//"Discover [Soil Tilling]",
+		"Discover [Writing]",
+		//"Discover [Archery]",
+		"Discover [Rock Breaking]",
+		//"[+1] Sight <for [{Military} {Land}] units>",
+		],
+		"cities": [
+			"[Merfolk] [City]",
+		]
+	},
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	//Barbarian
+	{
+		"name": "Barbarians",
+		"outerColor": [0,0,0],
+        "innerColor": [185,12,12],
+		"uniques": ["Can only heal by pillaging"]
+	},
+
+
+    
+    
+    
+    
+    
+    
+    
+   // <during the [Ancient era]> <upon conquering a city>
+    /*"Discover [Resource Technology]"//开资源
+		"Instantly provides [1] [Magic power]"//拿魔力
+		"Provides [1] [Magic power]<every [1] turns>"//回合魔
+		"Provides [-24] [Magic power]<every [24] turns>"//清空*/
+    //<during a Golden Age>
+    //"May Paradrop up to [3] tiles from inside friendly territory",
+    //"Production to [Gold] conversion in cities changed by [+25]%",
+
+]

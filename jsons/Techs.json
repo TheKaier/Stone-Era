@@ -1,0 +1,491 @@
+[
+    {
+        "columnNumber": 0,
+        "era": "Remote",
+        "techCost": 100,
+        "buildingCost": 40,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "Going Underground",
+                "row": 3,
+                "quote": "",
+                "uniques": ["Starting tech",
+                //"Enables Defensive Pacts",
+                //"Enables Open Borders agreements",
+                ]
+            },
+                ]
+    },
+    
+    {
+        "columnNumber": 1,
+        "era": "Remote",
+        "techCost": 20,
+        "buildingCost": 40,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "Hunting",//狩猎
+                "row": 1,
+                "quote": "",
+                "prerequisites": ["Going Underground"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Soil Tilling",//培土
+                "row": 2,
+                "quote": "",
+                "prerequisites": ["Going Underground"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Writing",//文字
+                "row": 3,
+                "quote": "",
+                "prerequisites": ["Going Underground"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Archery",//弓箭
+                "row": 4,
+                "quote": "",
+                "prerequisites": ["Going Underground"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Rock Breaking",//碎岩
+                "row": 5,
+                "quote": "",
+                "prerequisites": ["Going Underground"],
+                "uniques": [
+                
+                
+                ]
+            },
+                ]
+    },
+    {
+        "columnNumber": 2,
+        "era": "Ancient",
+        "techCost": 50,
+        "buildingCost": 40,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "Animal Domestication",//驯养
+                "row": 1,
+                "quote": "",
+                "prerequisites": ["Hunting","Soil Tilling"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Agriculture",//农业
+                "row": 2,
+                "quote": "",
+                "prerequisites": ["Soil Tilling"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Mineralogy",//矿物学
+                "row": 3,
+                "quote": "",
+                "prerequisites": ["Soil Tilling","Writing"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Wheel",//轮子
+                "row": 4,
+                "quote": "",
+                "prerequisites": ["Archery","Rock Breaking"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Mining",//采矿
+                "row": 5,
+                "quote": "",
+                "prerequisites": ["Rock Breaking"],
+                "uniques": [
+                
+                
+                ]
+            },
+                ]
+    },
+    {
+        "columnNumber": 3,
+        "era": "Ancient",
+        "techCost": 75,
+        "buildingCost": 40,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "Animal Whispering",
+                "row": 1,
+                "quote": "",
+                "prerequisites": ["Animal Domestication","Agriculture"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Botany",
+                "row": 2,
+                "quote": "",
+                "prerequisites": ["Agriculture","Mineralogy"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Metallurgy",
+                "row": 4,
+                "quote": "",
+                "prerequisites": ["Mineralogy","Mining"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Engineering",
+                "row": 5,
+                "quote": "",
+                "prerequisites": ["Mining","Wheel"],
+                "uniques": [
+                
+                
+                ]
+            },
+                ]
+    },
+    {
+        "columnNumber": 4,
+        "era": "Medieval",
+        "techCost": 125,
+        "buildingCost": 40,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "Philosophy",
+                "row": 2,
+                "quote": "",
+                "prerequisites": ["Animal Whispering","Botany"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Currency",
+                "row": 3,
+                "quote": "",
+                "prerequisites": ["Botany","Metallurgy"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Metal Casting",
+                "row": 4,
+                "quote": "",
+                "prerequisites": ["Metallurgy","Engineering"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Machinery",
+                "row": 5,
+                "quote": "",
+                "prerequisites": ["Metallurgy","Engineering"],
+                "uniques": [
+                
+                
+                ]
+            },
+                ]
+    },
+    {
+        "columnNumber": 5,
+        "era": "Medieval",
+        "techCost": 200,
+        "buildingCost": 40,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "Theology",
+                "row": 1,
+                "quote": "",
+                "prerequisites": ["Philosophy"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Commerce",
+                "row": 3,
+                "quote": "",
+                "prerequisites": ["Currency","Metal Casting"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Shipbuilding",
+                "row": 5,
+                "quote": "",
+                "prerequisites": ["Metal Casting","Machinery"],
+                "uniques": [
+                
+                
+                ]
+            },
+                ]
+    },
+    {
+        "columnNumber": 6,
+        "era": "Modern",
+        "techCost": 350,
+        "buildingCost": 40,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "Occultism",
+                "row": 1,
+                "quote": "",
+                "prerequisites": ["Theology"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Statecraft",
+                "row": 2,
+                "quote": "",
+                "prerequisites": ["Philosophy","Commerce"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Printing",
+                "row": 3,
+                "quote": "",
+                "prerequisites": ["Commerce"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Gunpowder",
+                "row": 4,
+                "quote": "",
+                "prerequisites": ["Commerce","Shipbuilding"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "Compass",
+                "row": 5,
+                "quote": "",
+                "prerequisites": ["Shipbuilding"],
+                "uniques": [
+                
+                
+                ]
+            },
+                ]
+    },
+    
+    
+/*
+Remote = 太古
+Ancient = 远古
+Medieval = 中古
+Modern = 现代
+
+Animal Domestication = 驯养
+Agriculture = 农业
+Mineralogy = 矿物学
+Wheel = 轮子
+Mining = 采矿
+
+Animal Whispering = 兽语
+Botany = 植物学
+Metallurgy = 冶金
+Engineering = 工程学
+
+Philosophy = 哲学
+Currency = 货币
+Metal Casting = 金属铸造
+Machinery = 机械
+
+Theology = 神学
+Commerce = 商业
+Shipbuilding = 造船术
+
+Occultism = 神秘学
+Statecraft = 国家制度
+Printing = 印刷术
+Gunpowder = 火药
+Compass = 罗盘
+
+Etching = 蚀刻术
+Commonwealth = 共同体
+Steam Engine = 蒸汽机
+Chemistry = 化学
+Aqua Construction = 水上建设
+*/
+
+
+    /*{
+        "columnNumber": 1,
+        "era": "Remote",
+        "techCost": 100,
+        "buildingCost": 40,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "111111111",
+                "row": 1,
+                "quote": "",
+                "prerequisites": ["xxxxxxxxxxx"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "22222221",
+                "row": 2,
+                "quote": "",
+                "prerequisites": ["xxxxxxxxxxx"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "33333333",
+                "row": 3,
+                "quote": "",
+                "prerequisites": ["xxxxxxxxxxx"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "4444444",
+                "row": 4,
+                "quote": "",
+                "prerequisites": ["xxxxxxxxxxx"],
+                "uniques": [
+                
+                
+                ]
+            },
+            {
+                "name": "5555555",
+                "row": 5,
+                "quote": "",
+                "prerequisites": ["xxxxxxxxxxx"],
+                "uniques": [
+                
+                
+                ]
+            },
+                ]
+    },*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+////"Instantly provides [1] [Resource.Scientific Research Point]",
+
+//"Instantly consumes [2] [Resource.Scientific Research Point]",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+]

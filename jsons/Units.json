@@ -1,0 +1,700 @@
+[
+
+
+
+	{
+		"name": "Settler",//移民
+		"unitType": "Civilian",
+		"movement": 2,
+		"cost": 70,
+		"uniques": [
+		"Founds a new city <by consuming this unit>",
+		"Requires at least [2] population",
+		],
+	},
+	{
+		"name": "Worker",//工人
+		"unitType": "Civilian",
+		"movement": 2,
+		"cost": 40,
+		"uniques": [
+		"Can build [Land] improvements on tiles", "Automation is a primary action",
+		],
+	},
+	{
+		"name": "Warrior",//勇士
+		"unitType": "March",
+		"movement": 2,
+		"strength": 8,
+		"cost": 25,
+		"requiredTech": "Rock Breaking",
+		"upgradesTo": "Early Swordsman",
+		"obsoleteTech": "Metallurgy",
+		"promotions": ["Conscript"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Conscript",
+		
+		
+		],
+	},
+	{
+		"name": "Scout",//斥候
+		"unitType": "March",
+		"movement": 3,
+		"strength": 5,
+		"cost": 20,
+		"requiredTech": "Hunting",
+		//"upgradesTo": "",
+		"obsoleteTech": "Animal Whispering",
+		"promotions": ["Conscript"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Conscript",
+		"Can upgrade to [Slinger] <after discovering [Archery]>",
+		"Can upgrade to [Archer] <after discovering [Archery]>",
+		],
+	},
+	{
+		"name": "Slinger",//投石手
+		"unitType": "March",
+		"movement": 2,
+		"strength": 5,
+		"range": 2,
+		"rangedStrength": 7,
+		"cost": 30,
+		"requiredTech": "Archery",
+		//"upgradesTo": "",
+		"obsoleteTech": "Engineering",
+		"promotions": ["Conscript"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Conscript",
+		"[Target Unit] gains the [Suppression] status for [2] turn(s) <upon damaging a [{March} {Conscript} {Light} {Loose}] unit> <with [33]% chance>",
+		],
+	},
+	{
+		"name": "Archer",//弓箭手
+		"unitType": "March",
+		"movement": 2,
+		"strength": 4,
+		"range": 2,
+		"rangedStrength": 8,
+		"cost": 30,
+		"requiredTech": "Archery",
+		"upgradesTo": "Armored Crossbowman",
+		"obsoleteTech": "Metal Casting",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Regular",
+		],
+	},
+	{
+		"name": "Stone Chariot",//石战车
+		"unitType": "Mobile",
+		"movement": 3,
+		"strength": 8,
+		"range": 2,
+		"rangedStrength": 10,
+		"cost": 45,
+		"requiredTech": "Wheel",
+		"upgradesTo": "Spear-Launcher Chariot",
+		"obsoleteTech": "Engineering",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Regular",
+		"Must set up to ranged attack",
+		"Rough terrain penalty",
+		"[+20]% Strength <when defending>",
+		],
+	},
+	{
+		"name": "Rock Spearman",//岩枪兵
+		"unitType": "March",
+		"movement": 2,
+		"strength": 11,
+		"cost": 40,
+		"requiredTech": "Mining",
+		"upgradesTo": "Spear Phalanx",
+		"obsoleteTech": "Machinery",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Regular",
+		"[+10]% Strength <when above [90] HP>",
+		"[+20]% Strength <vs [{Mobile} {Loose}] units>",
+		],
+	},
+	{
+		"name": "Crystal Spearman",//晶枪兵
+		"unitType": "March",
+		"movement": 2,
+		"strength": 13,
+		"cost": 55,
+		"requiredTech": "Mining",
+		"upgradesTo": "Spear Phalanx",
+		"obsoleteTech": "Machinery",
+		"promotions": ["Elite"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Elite",
+		"[Target Unit] gains the [Vulnerability] status for [2] turn(s) <upon damaging a [{Light} {Loose}] unit>",
+		"[+20]% Strength <vs [{Mobile} {Loose}] units>",
+		],
+	},
+	{
+		"name": "Spider Rider",//蜘蛛骑士
+		"unitType": "Mobile",
+		"movement": 4,
+		"strength": 12,
+		"cost": 55,
+		"requiredTech": "Animal Whispering",
+		"upgradesTo": "Beastmaster Soldier",
+		"obsoleteTech": "Philosophy",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Regular",
+		"Consumes [1] [War Spider]",
+		"[-1] Movement <in [Vast] tiles>",
+		"[Target Unit] gains the [Web Bind] status for [2] turn(s) <upon damaging a [{Light} {Loose}] unit> <with [33]% chance>",
+		],
+	},
+	{
+		"name": "Rock Worm Rider",//岩虫骑士
+		"unitType": "Mobile",
+		"movement": 3,
+		"strength": 12,
+		"cost": 55,
+		"requiredTech": "Animal Whispering",
+		"upgradesTo": "Beastmaster Soldier",
+		"obsoleteTech": "Philosophy",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Regular",
+		"Consumes [1] [Rock Worm]",
+		"[Target Unit] gains the [Stun] status for [2] turn(s) <upon damaging a [{Light} {Loose}] unit> <with [33]% chance>",
+		],
+	},
+	{
+		"name": "Witch Doctor",//巫医
+		"unitType": "Civilian",
+		"movement": 2,
+		"cost": 40,
+		"requiredTech": "Botany",
+		"upgradesTo": "Medical Corps",
+		"obsoleteTech": "Philosophy",
+		"uniques": [
+		"All adjacent units heal [+5] HP when healing",
+		"Comment [Stacking unit heals [5] HP upon turn end]",
+		],
+	},
+	{
+		"name": "Early Swordsman",//早期剑士
+		"unitType": "March",
+		"movement": 2,
+		"strength": 13,
+		"cost": 50,
+		"requiredTech": "Metallurgy",
+		//"upgradesTo": "Early Swordsman",
+		"obsoleteTech": "Metal Casting",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Regular",
+		"Can upgrade to [Crimson Gold Swordsman] <after discovering [Metal Casting]>",
+		"Can upgrade to [Gold Jade Swordsman] <after discovering [Metal Casting]>",
+		"Can upgrade to [Blue Crystal Swordsman] <after discovering [Metal Casting]>",
+		],
+	},
+	{
+		"name": "Crystal Swordsman",//晶石剑士
+		"unitType": "March",
+		"movement": 2,
+		"strength": 15,
+		"cost": 65,
+		"requiredTech": "Metallurgy",
+		//"upgradesTo": "Early Swordsman",
+		"obsoleteTech": "Metal Casting",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Regular",
+		"[This Unit] gains the [Crystal Protection] promotion <when above [99] HP> <upon turn start>",
+		"[Target Unit] gains the [Bleed] status for [2] turn(s) <upon damaging a [Mobile] unit>",
+		"Can upgrade to [Crimson Gold Swordsman] <after discovering [Metal Casting]>",
+		"Can upgrade to [Gold Jade Swordsman] <after discovering [Metal Casting]>",
+		"Can upgrade to [Blue Crystal Swordsman] <after discovering [Metal Casting]>",
+		],
+	},
+	{
+		"name": "Spear-Launcher Chariot",//射枪车
+		"unitType": "Mobile",
+		"movement": 4,
+		"strength": 8,
+		"range": 2,
+		"rangedStrength": 10,
+		"cost": 45,
+		"requiredTech": "Engineering",
+		"upgradesTo": "Phalanx Chariot",
+		"obsoleteTech": "Machinery",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Regular",
+		"Rough terrain penalty",
+		"[+20]% Strength <vs [{Light} {March}] units> <when attacking>",
+		"[Target Unit] gains the [Vulnerability] status for [2] turn(s) <upon damaging a [{Light} {Loose}] unit> <with [33]% chance>",
+		],
+	},
+	{
+        "name": "Rock Crusher", //碎岩车
+        "unitType": "Artillery",
+        "movement": 2,
+		"strength": 11,
+		"cost": 50,
+        "requiredTech": "Engineering",
+        "upgradesTo": "Drill Vehicle",
+        "obsoleteTech": "Machinery",
+        "promotions": ["Conscript"],
+        "uniques": [
+        "Light",
+		"Loose",
+		"Conscript",
+		"[+100]% Strength <vs cities> <when attacking>",
+		"[Target Unit] gains the [Stun] status for [2] turn(s) <upon damaging a [{March} {Light} {Loose}] unit> <with [50]% chance>",
+        ],
+    },
+	{
+		"name": "Medical Corps",//医疗队
+		"unitType": "Civilian",
+		"movement": 2,
+		"cost": 60,
+		"requiredTech": "Philosophy",
+		//"upgradesTo": "",
+		//"obsoleteTech": "",
+		"uniques": [
+		"All adjacent units heal [+10] HP when healing",
+		"Comment [Stacking unit heals [10] HP upon turn end]",
+		],
+	},
+	{
+		"name": "Beastmaster Soldier",//驭兽兵
+		"unitType": "Mobile",
+		"movement": 4,
+		"strength": 21,
+		"cost": 80,
+		"requiredTech": "Philosophy",
+		"upgradesTo": "Armed Beast Horde",
+		"obsoleteTech": "Statecraft",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Regular",
+		"Consumes [1] [War Spider]",
+		"Consumes [1] [Rock Worm]",
+		"[+15]% Strength <vs [{Light} {Loose}] units> <when attacking>",
+		"[Target Unit] gains the [Bleed] status for [2] turn(s) <upon damaging a [{March} {Loose}] unit> <with [66]% chance>",
+		"[Target Unit] gains the [Web Bind] status for [2] turn(s) <upon damaging a [{March} {Loose}] unit> <with [33]% chance>",
+		"[Target Unit] gains the [Stun] status for [2] turn(s) <upon damaging a [{March} {Loose}] unit> <with [50]% chance>",
+		],
+	},
+	{
+		"name": "Crimson Gold Swordsman",//赤金剑士
+		"unitType": "March",
+		"movement": 2,
+		"strength": 20,
+		"cost": 75,
+		"requiredTech": "Metal Casting",
+		"upgradesTo": "Spear Legion",
+		"obsoleteTech": "Gunpowder",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Heavy",
+		"Loose",
+		"Regular",
+		"Consumes [1] [Crimson Gold]",
+		"[Target Unit] gains the [Bleed] status for [3] turn(s) <upon damaging a [Light] unit>",
+		"[This Unit] gains the [Crimson Gold Protection] promotion <when below [66] HP> <upon turn start>",
+		
+		],
+	},
+	{
+		"name": "Gold Jade Swordsman",//金玉剑士
+		"unitType": "March",
+		"movement": 2,
+		"strength": 20,
+		"cost": 75,
+		"requiredTech": "Metal Casting",
+		"upgradesTo": "Spear Legion",
+		"obsoleteTech": "Gunpowder",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Heavy",
+		"Loose",
+		"Regular",
+		"Consumes [1] [Gold Jade]",
+		"[Target Unit] gains the [Bleed] status for [3] turn(s) <upon damaging a [Light] unit>",
+		"[This Unit] gains the [Gold Jade Protection] promotion <when above [75] HP> <upon turn start>",
+		
+		],
+	},
+	{
+		"name": "Blue Crystal Swordsman",//蓝晶剑士
+		"unitType": "March",
+		"movement": 2,
+		"strength": 20,
+		"cost": 75,
+		"requiredTech": "Metal Casting",
+		"upgradesTo": "Spear Legion",
+		"obsoleteTech": "Gunpowder",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Heavy",
+		"Loose",
+		"Regular",
+		"Consumes [1] [Blue Crystal]",
+		"[Target Unit] gains the [Bleed] status for [3] turn(s) <upon damaging a [Light] unit>",
+		"[This Unit] gains the [Blue Crystal Protection] promotion <when below [75] HP> <upon turn start>",
+		
+		],
+	},
+	{
+		"name": "Armored Crossbowman",//披甲弩兵
+		"unitType": "March",
+		"movement": 2,
+		"strength": 12,
+		"range": 2,
+		"rangedStrength": 17,
+		"cost": 70,
+		"requiredTech": "Metal Casting",
+		"upgradesTo": "Shooting Legion",
+		"obsoleteTech": "Gunpowder",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Loose",
+		"Regular",
+		//"Consumes [1] [Gold Jade]",
+		"[Target Unit] gains the [Vulnerability] status for [3] turn(s) <upon damaging a [Light] unit>",
+		],
+	},
+	{
+		"name": "Phalanx Chariot",//列阵战车
+		"unitType": "Mobile",
+		"movement": 4,
+		"strength": 15,
+		"range": 2,
+		"rangedStrength": 15,
+		"cost": 70,
+		"requiredTech": "Machinery",
+		"upgradesTo": "Shooting Legion",
+		"obsoleteTech": "Gunpowder",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Dense",
+		"Regular",
+		//"Consumes [1] [Blue Crystal]",
+		"Rough terrain penalty",
+		"[+15]% Strength <vs [Loose] units>",
+		"[Target Unit] gains the [Suppression] status for [3] turn(s) <upon damaging a [Loose] unit>",
+		],
+	},
+	{
+		"name": "Spear Phalanx",//枪刺方阵
+		"unitType": "March",
+		"movement": 2,
+		"strength": 18,
+		"cost": 70,
+		"requiredTech": "Machinery",
+		"upgradesTo": "Spear Legion",
+		"obsoleteTech": "Gunpowder",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Dense",
+		"Regular",
+		//"Consumes [1] [Blue Crystal]",
+		"[Target Unit] gains the [Suppression] status for [3] turn(s) <upon damaging a [Loose] unit>",
+		"[+20]% Strength <vs [Mobile] units>",
+		],
+	},
+	{
+        "name": "Drill Vehicle", //钻岩车
+        "unitType": "Artillery",
+        "movement": 2,
+		"strength": 17,
+		"cost": 80,
+        "requiredTech": "Machinery",
+        "upgradesTo": "Rock-Crushing Cannon",
+        "obsoleteTech": "Gunpowder",
+        "promotions": ["Regular"],
+        "uniques": [
+        "Heavy",
+		"Loose",
+		"Regular",
+		//"Consumes [1] [Crimson Gold]",
+		"[+150]% Strength <vs cities> <when attacking>",
+		"[Target Unit] gains the [Stun] status for [2] turn(s) <upon damaging a [{March} {Light} {Loose}] unit>",
+        ],
+    },
+	{
+		"name": "Martial Officer",//武官
+		"unitType": "Civilian",
+		"movement": 2,
+		"cost": 60,
+		"requiredTech": "Theology",
+		//"upgradesTo": "",
+		//"obsoleteTech": "",
+		"uniques": [
+		"All adjacent units heal [+5] HP when healing",
+		"Comment [Stacking unit gains [1] XP upon turn end]",
+		],
+	},
+	{
+		"name": "Spear Legion",//枪刺军团
+		"unitType": "March",
+		"movement": 2,
+		"strength": 26,
+		"cost": 100,
+		"requiredTech": "Gunpowder",
+		//"upgradesTo": "",
+		//"obsoleteTech": "",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Heavy",
+		"Dense",
+		"Regular",
+		//"Consumes [1] [Blue Crystal]",
+		"[+10]% Strength <vs [Mobile] units>",
+		"[+10]% Strength <vs [Loose] units>",
+		"[Target Unit] gains the [Suppression] status for [2] turn(s) <upon damaging a [Loose] unit>",
+		"[Target Unit] gains the [Bleed] status for [2] turn(s) <upon damaging a [Loose] unit>",
+		],
+	},
+	{
+		"name": "Shooting Legion",//射击军团
+		"unitType": "March",
+		"movement": 2,
+		"strength": 16,
+		"range": 2,
+		"rangedStrength": 21,
+		"cost": 100,
+		"requiredTech": "Gunpowder",
+		//"upgradesTo": "",
+		//"obsoleteTech": "",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Light",
+		"Dense",
+		"Regular",
+		//"Consumes [1] [Blue Crystal]",
+		"[+10]% Strength <vs [Light] units>",
+		"[+10]% Strength <vs [Artillery] units>",
+		"[Target Unit] gains the [Bleed] status for [2] turn(s) <upon damaging a [Light] unit>",
+		"[Target Unit] gains the [Critical Wound] status for [2] turn(s) <upon damaging a [Light] unit>",
+		],
+	},
+	{
+        "name": "Rock-Crushing Cannon", //碎岩炮
+        "unitType": "Artillery",
+        "movement": 2,
+		"strength": 14,
+		"range": 2,
+		"rangedStrength": 17,
+		"cost": 100,
+        "requiredTech": "Gunpowder",
+        //"upgradesTo": "",
+        //"obsoleteTech": "",
+        "promotions": ["Regular"],
+        "uniques": [
+        "Heavy",
+		"Loose",
+		"Regular",
+		//"Consumes [1] [Crimson Gold]",
+		"[+150]% Strength <vs cities> <when attacking>",
+		"[+10]% Strength <vs [Dense] units>",
+		"[+10]% Strength <vs [Conscript] units>",
+		"[Target Unit] gains the [Stun] status for [2] turn(s) <upon damaging a [Dense] unit>",
+		"[Target Unit] gains the [Critical Wound] status for [2] turn(s) <upon damaging a [Dense] unit>",
+        ],
+    },
+	{
+		"name": "Armed Beast Horde",//武装兽群
+		"unitType": "Mobile",
+		"movement": 5,
+		"strength": 30,
+		"cost": 125,
+		"requiredTech": "Statecraft",
+		//"upgradesTo": "",
+		//"obsoleteTech": "",
+		"promotions": ["Regular"],
+		"uniques": [
+		"Heavy",
+		"Dense",
+		"Regular",
+		//"Consumes [1] [Crimson Gold]",
+		//"Consumes [1] [Blue Crystal]",
+		"Consumes [1] [War Spider]",
+		"Consumes [1] [Rock Worm]",
+		"[+20]% Strength <vs [Conscript] units>",
+		"[Target Unit] gains the [Suppression] status for [2] turn(s) <upon damaging a [March] unit>",
+		"[Target Unit] gains the [Stun] status for [2] turn(s) <upon damaging a [Artillery] unit>",
+		],
+	},
+	
+	
+	
+	
+	
+	
+	//
+	//
+	//
+	//
+	//征召
+	{
+		"name": "Early Mercenary",//早期佣兵
+		"unitType": "March",
+		"movement": 2,
+		"strength": 11,
+		"cost": 0,
+		"requiredTech": "Metallurgy",
+		"obsoleteTech": "Currency",
+		"promotions": ["Conscript"],
+		"uniques": [
+		"Unbuildable",
+		"Light",
+		"Loose",
+		"Conscript",
+		"Gain [-20] [Culture]",
+		"Instantly consumes [15] [Reserve Forces]",
+		"[This Unit] takes [100] damage <after adopting [Withdraw From Combat]> <upon turn end>",
+		"Gain [5] [Culture] <after adopting [Withdraw From Combat]> <upon turn end>",
+		],
+	},
+	{
+		"name": "Professional Mercenary",//佣兵
+		"unitType": "March",
+		"movement": 2,
+		"strength": 17,
+		"cost": 0,
+		"requiredTech": "Currency",
+		"obsoleteTech": "Commerce",
+		"promotions": ["Conscript"],
+		"uniques": [
+		"Unbuildable",
+		"Light",
+		"Dense",
+		"Conscript",
+		"Gain [-40] [Culture]",
+		"Instantly consumes [30] [Reserve Forces]",
+		"[This Unit] takes [100] damage <after adopting [Withdraw From Combat]> <upon turn end>",
+		"Gain [10] [Culture] <after adopting [Withdraw From Combat]> <upon turn end>",
+		],
+	},
+	{
+		"name": "Mercenary Legion",//佣兵军团
+		"unitType": "March",
+		"movement": 2,
+		"strength": 22,
+		"cost": 0,
+		"requiredTech": "Commerce",
+		//"obsoleteTech": "",
+		"promotions": ["Conscript"],
+		"uniques": [
+		"Unbuildable",
+		"Heavy",
+		"Dense",
+		"Conscript",
+		"Gain [-60] [Culture]",
+		"Instantly consumes [50] [Reserve Forces]",
+		"[This Unit] takes [100] damage <after adopting [Withdraw From Combat]> <upon turn end>",
+		"Gain [15] [Culture] <after adopting [Withdraw From Combat]> <upon turn end>",
+		],
+	},
+	
+	
+	
+	
+	
+	
+	/*
+	Light = 轻型
+Heavy = 重型
+Mobile = 机动
+March = 行军
+Artillery = 器械
+Loose = 松散
+Dense = 密集
+Conscript = 征召
+Regular = 常备
+Elite = 精英
+Vessel = 船只
+*/
+/*
+
+UnitType.Civilian = 平民
+
+UnitType.Militia = 民兵
+
+UnitType.LightInfantry = 轻步兵
+
+UnitType.HeavyInfantry = 重步兵
+
+UnitType.Instrument = 器械
+
+UnitType.Motility = 机动
+
+UnitType.Nuclear = 核武器
+
+UnitType.Armoured = 装甲
+
+UnitType.Drone = 无人机
+
+		"Unbuildable",
+		//"Cannot attack",
+		//"Cannot move",
+		"No defensive terrain bonus"
+		"Never appears as a Barbarian unit",
+		"Only available <with [Money]>",
+		"Instantly consumes [500] [Money]",
+		"[1] free [ArmyfactoryT1] units appear <for [2] movement>",
+*/
+
+
+
+	
+	
+	//<with [3] to [6] neighboring [Weather controller] tiles>
+	//"[+1] Range"
+	//"Instantly consumes [10] [Horses]",
+	//"Instantly provides [5] [Horses]",
+	//<upon being defeated>
+	//<when above [300] [Coefficient of collapse]>
+	//"Heal this unit by [5] HP",
+	//"This Unit gains [2] XP",
+	//<for [1] movement> <[3] times>"
+	//"Transfer Movement to [Great General]",
+	//"promotions": ["Amphibious"],
+	//"Will not be displayed in Civilopedia"
+	//<during a Golden Age>
+	//"This Unit loses [1] movement",
+]

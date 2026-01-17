@@ -1,0 +1,28 @@
+[//"Triggers a [事件名] event"
+{
+        "name":"super event",
+        "text":"我不是发现了希望，我是窥见了注定到来的终末！甚至连“终末”这个词都显得过于温情，这更像是一种存在层面的格式化。\n\n废土之上，幸存者们还在为了一口净水、一块庇护所相互厮杀，崇拜着扭曲的变异图腾，或是向早已不再回应的旧日神明祈祷。他们以为自己在对抗末日，殊不知，真正的末日换了一副面孔，即将悄无声息地降临，将他们连同他们挣扎的意义一同抹去。经过无数次在辐射尘暴中的搜寻，在变异体巢穴边缘的试探，以及用三罐过期的合成蛋白块从一个意识不清的“呓语者”口中换来的破碎信息，我终于找到了它。不在宏伟的地标下，而是在一座早已被掏空的地下图书馆的最底层，一个用铅和某种暗银色金属密封的隔间里。",
+        "civilopediaText":[
+			
+            {"extraImage":"super event", "imageSize":400},
+		],
+        "choices":[
+        {
+        "text":"Fight to the last minute!",
+        "uniques":[
+        
+        "Gain [1000] [Gold]",
+		    ],
+        },
+        ]
+    },
+
+]
+    //<hidden from users>
+    //<with [20]% chance>
+    //<after [40] turns>
+    //<when at war>
+    //<when not at war>
+    //<for [28] turns>
+    //<every [8] turns>
+    //<when number of [Stability] is less than [Faith]>

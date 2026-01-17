@@ -1,0 +1,109 @@
+[
+    {
+        "name": "Policy menu",
+        "era": "Remote",
+        "priorities": {
+            
+        },
+        "uniques": [
+            
+            
+        ],
+        "policies": [
+            {
+                "name": "Volunteer Military System",
+                "uniques": [
+                "Comment [Each city provides an additional [30] Reserve Max]",
+                "Remove [Conscription System] <hidden from users>",
+		        "Remove [Compulsory Conscription System] <hidden from users>",
+		        
+		        "Unavailable <for [AI player] Civilizations> <hidden from users>",
+                ],
+                "row": 1,
+                "column": 1
+            },
+            {
+                "name": "Conscription System",
+                "uniques": [
+                "Comment [Each city provides an additional [60] Reserve Max]",
+                "Remove [Volunteer Military System] <hidden from users>",
+		        "Remove [Compulsory Conscription System] <hidden from users>",
+		        "[-10]% [Production] [in all cities]",
+		        "[-10]% [Gold] [in all cities]",
+		        //"Only available <when below [0] [Happiness]>",
+		        "Unavailable <for [AI player] Civilizations> <hidden from users>",
+                ],
+                "row": 1,
+                "column": 3
+            },
+            {
+                "name": "Compulsory Conscription System",
+                "uniques": [
+                "Comment [Each city provides an additional [100] Reserve Max]",
+                "Remove [Volunteer Military System] <hidden from users>",
+		        "Remove [Conscription System] <hidden from users>",
+		        "[-20]% [Production] [in all cities]",
+		        "[-20]% [Gold] [in all cities]",
+		        //"Only available <when below [0] [Happiness]>",
+		        "Unavailable <for [AI player] Civilizations> <hidden from users>",
+		        
+                ],
+                "row": 1,
+                "column": 5
+            },
+            {
+                "name": "Go Into Action",//投入作战
+                "uniques": [
+                "[1] free [Early Mercenary] units appear <every [4] turns> <after discovering [Metallurgy]> <before discovering [Currency]> <after adopting [Volunteer Military System]><upon turn end> <for every [1] [Cities point]> <when number of [Reserve Forces] is more than [Reserve Size]>",
+                "[1] free [Professional Mercenary] units appear <every [4] turns> <after discovering [Currency]> <before discovering [Commerce]> <after adopting [Volunteer Military System]><upon turn end> <for every [1] [Cities point]> <when number of [Reserve Forces] is more than [Reserve Size]>",
+                "[1] free [Mercenary Legion] units appear <every [4] turns> <after discovering [Commerce]> <after adopting [Volunteer Military System]><upon turn end> <for every [1] [Cities point]> <when number of [Reserve Forces] is more than [Reserve Size]>",
+                
+                
+                "[1] free [Early Mercenary] units appear <every [3] turns> <after discovering [Metallurgy]> <before discovering [Currency]> <after adopting [Conscription System]><upon turn end> <for every [1] [Cities point]> <when number of [Reserve Forces] is more than [Reserve Size]>",
+                "[1] free [Professional Mercenary] units appear <every [3] turns> <after discovering [Currency]> <before discovering [Commerce]> <after adopting [Conscription System]><upon turn end> <for every [1] [Cities point]> <when number of [Reserve Forces] is more than [Reserve Size]>",
+                "[1] free [Mercenary Legion] units appear <every [3] turns> <after discovering [Commerce]> <after adopting [Conscription System]><upon turn end> <for every [1] [Cities point]> <when number of [Reserve Forces] is more than [Reserve Size]>",
+                
+                
+                "[1] free [Early Mercenary] units appear <every [2] turns> <after discovering [Metallurgy]> <before discovering [Currency]> <after adopting [Compulsory Conscription System]><upon turn end> <for every [1] [Cities point]> <when number of [Reserve Forces] is more than [Reserve Size]>",
+                "[1] free [Professional Mercenary] units appear <every [2] turns> <after discovering [Currency]> <before discovering [Commerce]> <after adopting [Compulsory Conscription System]><upon turn end> <for every [1] [Cities point]> <when number of [Reserve Forces] is more than [Reserve Size]>",
+                "[1] free [Mercenary Legion] units appear <every [2] turns> <after discovering [Commerce]> <after adopting [Compulsory Conscription System]><upon turn end> <for every [1] [Cities point]> <when number of [Reserve Forces] is more than [Reserve Size]>",
+                
+                
+                
+                    "Only available <after adopting [Withdraw From Combat]> <hidden from users>",
+                    "Remove [Withdraw From Combat] <hidden from users>",
+                    "Unavailable <for [AI player] Civilizations> <hidden from users>",
+                ],
+                //"requires": [""],
+                "row": 2,
+                "column": 1
+            },
+            {
+                "name": "Withdraw From Combat",//退出
+                "uniques": [
+                    "Only available <after adopting [Go Into Action]> <hidden from users>",
+                    "Remove [Go Into Action] <hidden from users>",
+                    "Unavailable <for [AI player] Civilizations> <hidden from users>",
+                ],
+                //"requires": [""],
+                "row": 2,
+                "column": 3
+            },
+            {
+                "name": "404",//
+                "uniques": [
+                    "Unavailable <hidden from users>",
+                ],
+                //"requires": [""],
+                "row": 2,
+                "column": 5
+            },
+            {
+                "name": "Policy menu Complete",
+                "uniques": [
+                
+                ]
+            }
+        ]
+    },
+]

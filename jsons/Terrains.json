@@ -1,0 +1,282 @@
+[
+	// Base terrains
+	/*{
+		"name": "Underground Sea",//深海
+		"type": "Water",
+		//"food": 1,
+		//"gold": 1,
+		"movementCost": 1,
+		"RGB": [43, 87, 151]
+	},*/
+	{
+		"name": "Underground Sea",//浅海
+		"type": "Water",
+		//"food": 2,
+		"movementCost": 1,
+		"RGB": [70, 138, 216],
+		"uniques": ["[+2] to Fertility for Map Generation",
+            "Considered [Desirable] when determining start locations <on water maps>",
+            "Every [40] tiles with this terrain will receive a major deposit of a strategic resource."]
+	},
+	
+    
+	{
+		"name": "Underground Wasteland",//地下荒地
+		"type": "Land",
+		"food": 1,
+		"movementCost": 1,
+        "RGB": [188,188,188],
+        "uniques": [
+        "Vast",
+            "Occurs at temperature between [-0.4] and [0.1] and humidity between [0.2] and [0.4]",
+            "Occurs at temperature between [0.1] and [0.2] and humidity between [0.3] and [0.4]",
+            "Occurs at temperature between [-0.5] and [0.5] and humidity between [0.6] and [0.8]",
+            "Occurs at temperature between [-0.5] and [1] and humidity between [0.9] and [1]",
+            "Occurs at temperature between [0.9] and [1] and humidity between [0.2] and [1]",
+            "Occurs at temperature between [0.8] and [0.9] and humidity between [0.6] and [1]",
+            "Occurs at temperature between [0.7] and [0.8] and humidity between [0.7] and [1]",
+            "Occurs at temperature between [0.6] and [0.8] and humidity between [0.4] and [0.6]",
+            "[+3] to Fertility for Map Generation",
+            "A Region is formed with at least [30]% [Underground Wasteland] tiles, with priority [7]",
+            "A Region can not contain more [Cave Zone] tiles than [Underground Wasteland] tiles",
+            "Considered [Desirable] when determining start locations",
+            "Considered [Food] when determining start locations <in [Mushroom Forest] Regions>",
+            "Considered [Food] when determining start locations <in [Gemstone Grove] Regions>",
+            "Considered [Food] when determining start locations <in [Hybrid] Regions>",
+            "Every [33] tiles with this terrain will receive a major deposit of a strategic resource."
+            
+            
+            
+            ]
+    },
+    {
+		"name": "Cave Zone",//洞穴区
+		"type": "Land",
+		"production": 1,
+		"movementCost": 1,
+        "RGB": [154,153,152],
+        "uniques": [
+        "Wide",
+        
+        "Occurs in groups of [1] to [10] tiles"
+            "Occurs at temperature between [-0.4] and [-0.1] and humidity between [0] and [0.2]",
+            "Occurs at temperature between [-0.4] and [0.4] and humidity between [0.4] and [0.6]",
+            "Occurs at temperature between [0.4] and [0.5] and humidity between [0.5] and [0.6]",
+            "Occurs at temperature between [-0.6] and [0.7] and humidity between [0.8] and [0.9]",
+            "Occurs at temperature between [-0.6] and [-0.5] and humidity between [0.9] and [1]",
+            "Occurs at temperature between [0.9] and [1] and humidity between [0] and [0.2]",
+            "Occurs at temperature between [0.8] and [0.9] and humidity between [0.2] and [0.6]",
+            "Occurs at temperature between [0.7] and [0.8] and humidity between [0.3] and [0.4]",
+            "Occurs at temperature between [0.6] and [0.8] and humidity between [0.6] and [0.7]",
+            "Occurs at temperature between [0.5] and [0.7] and humidity between [0.7] and [0.8]",
+            "[+4] to Fertility for Map Generation",
+            "A Region is formed with at least [30]% [Cave Zone] tiles, with priority [6]",
+            "A Region can not contain more [Underground Wasteland] tiles than [Cave Zone] tiles",
+            "Considered [Desirable] when determining start locations",
+            "Considered [Food] when determining start locations <in [Rock] Regions>",
+            "Considered [Food] when determining start locations <in [Brittle Rock] Regions>",
+            
+            "Considered [Food] when determining start locations <in [Cave Zone] Regions>",
+            "Considered [Food] when determining start locations <in [Hybrid] Regions>",
+            "Every [33] tiles with this terrain will receive a major deposit of a strategic resource."
+            "Becomes [Underground Wasteland] when adjacent to [River]",
+            "Must be adjacent to [6] [Land] tiles",
+            ]
+    },
+    {
+		"name": "Brittle Rock",//松脆岩石
+		"type": "Land",
+		"impassable": true,
+		"movementCost": 1,
+        "RGB": [98,98,98],
+        "uniques": [
+        "Narrow",
+            "Occurs at temperature between [-0.1] and [0.9] and humidity between [0] and [0.2]",
+            "Occurs at temperature between [0.1] and [0.8] and humidity between [0.2] and [0.3]",
+            "Occurs at temperature between [0.2] and [0.7] and humidity between [0.3] and [0.4]",
+            "Occurs at temperature between [0.4] and [0.6] and humidity between [0.4] and [0.5]",
+            "Occurs at temperature between [0.5] and [0.6] and humidity between [0.5] and [0.7]",
+            "[+1] to Fertility for Map Generation",
+            "A Region is formed with at least [25]% [Brittle Rock] tiles, with priority [4]",
+            "Becomes [Cave Zone] when adjacent to [River]",
+            "Considered [Undesirable] when determining start locations <in all except [Brittle Rock] Regions>",
+            "Every [13] tiles with this terrain will receive a major deposit of a strategic resource.",
+            "Must be adjacent to [6] [Land] tiles",
+            ]
+    },
+    {
+		"name": "Rock",//岩石
+		"type": "Land",
+		"impassable": true,
+		"movementCost": 1,
+        "RGB": [48,48,48],
+        "uniques": [
+        "Narrow",
+            "Occurs at temperature between [-0.9] and [-0.6] and humidity between [0.8] and [1]",
+            "Occurs at temperature between [-0.8] and [-0.5] and humidity between [0.6] and [0.8]",
+            "Occurs at temperature between [-0.7] and [-0.4] and humidity between [0.4] and [0.6]",
+            "Occurs at temperature between [-0.6] and [-0.4] and humidity between [0.2] and [0.4]",
+            "Occurs at temperature between [-0.5] and [-0.4] and humidity between [0] and [0.2]",
+            "[+2] to Fertility for Map Generation",
+            "A Region is formed with at least [30]% [Rock] tiles and [Brittle Rock] tiles, with priority [1]",
+            "Considered [Food] when determining start locations <in [Rock] Regions>",
+            "Considered [Desirable] when determining start locations <in [Rock] Regions>",
+            "Becomes [Brittle Rock] when adjacent to [River]",
+            "Every [16] tiles with this terrain will receive a major deposit of a strategic resource.",
+            "Must be adjacent to [6] [Land] tiles",
+            
+            ]
+            
+    },
+    /*Vast = 广阔
+Wide = 宽阔
+Narrow = 狭窄
+    
+    Underground Wasteland = 地下荒地
+Cave Zone = 洞穴区
+Brittle Rock = 松脆岩石
+Rock = 岩石
+Underground Sea = 地下海
+Underground Lake = 地下湖
+Gemstone Grove = 宝石树林
+Mushroom Forest = 蘑菇林
+Stalactite Cluster = 石钟乳丛
+Mossy Ground = 苔藓地*/
+	/*{
+		"name": "Lakes",//湖泊
+		"type": "Water",
+		"food": 2,
+		"gold": 1,
+		"RGB": [0, 171, 169],
+		"uniques": ["Fresh water",
+					"Considered [Food] when determining start locations",
+					"Considered [Desirable] when determining start locations"],
+        "civilopediaText": [
+            {"text": "Lakes provide fresh water to adjacent tiles, allowing farming where it would otherwise not be possible (similar to Rivers and Oases)."},
+            {"text": "Rivers", "link":"Terrain/River"},
+            {"text": "Oasis", "link":"Terrain/Oasis"},
+            {"text": "Farm", "link":"Improvement/Farm"},
+            {"text": "Civil Service", "link":"Technology/Civil Service"},
+            {"text": "Fertilizer", "link":"Technology/Fertilizer"}
+        ]
+	},*/
+	
+	{
+		"name": "Gemstone Grove",//宝石树林
+		"type": "TerrainFeature",
+		"production": 2,
+		"gold": 1,
+		"movementCost": 2,
+		//"overrideStats": true,
+		"unbuildable": true,
+		"defenceBonus": 0.15,
+		"occursOn": ["Underground Wasteland","Cave Zone"],
+		"uniques": [
+		"Rough terrain",
+		"Vegetation",
+		"Provides a one-time bonus of [+100 Gold] to the closest city when cut down <(modified by game speed)>",
+		"Blocks line-of-sight from tiles at same elevation",
+					"[25]% Chance to be destroyed by nukes",
+					"A Region is formed with at least [30]% [Gemstone Grove] tiles, with priority [3]",
+					"A Region is formed with at least [35]% [Gemstone Grove] tiles and [Mushroom Forest] tiles, with priority [3]",
+					"A Region can not contain more [Mushroom Forest] tiles than [Gemstone Grove] tiles",
+					"Considered [Desirable] when determining start locations",
+					"Considered [Production] when determining start locations",
+					"Considered [Food] when determining start locations <in [Gemstone Grove] Regions>",
+					"Considered [Food] when determining start locations <in [Rock] Regions>",
+					"Every [39] tiles with this terrain will receive a major deposit of a strategic resource.",
+					"Occurs in groups of [7] to [12] tiles",
+		],
+	},
+	{
+		"name": "Mushroom Forest",//蘑菇林
+		"type": "TerrainFeature",
+		"food": 2,
+		"movementCost": 2,
+		//"overrideStats": true,
+		"unbuildable": true,
+		"defenceBonus": 0.15,
+		"occursOn": ["Underground Wasteland","Cave Zone"],
+		"uniques": [
+		"Rough terrain",
+		"Vegetation",
+		"Provides a one-time bonus of [+30 Food] to the closest city when cut down <(modified by game speed)>",
+		"Blocks line-of-sight from tiles at same elevation",
+					"[25]% Chance to be destroyed by nukes",
+					"A Region is formed with at least [30]% [Gemstone Grove] tiles, with priority [3]",
+					"A Region is formed with at least [35]% [Gemstone Grove] tiles and [Mushroom Forest] tiles, with priority [3]",
+					"A Region can not contain more [Mushroom Forest] tiles than [Gemstone Grove] tiles",
+					"Considered [Desirable] when determining start locations",
+					"Considered [Production] when determining start locations",
+					"Considered [Food] when determining start locations <in [Gemstone Grove] Regions>",
+					"Considered [Food] when determining start locations <in [Rock] Regions>",
+					"Every [39] tiles with this terrain will receive a major deposit of a strategic resource.",
+					"Occurs in groups of [7] to [12] tiles",
+		],
+	},
+	{
+		"name": "Stalactite Cluster",//石钟乳丛
+		"type": "TerrainFeature",
+		"production": 2,
+		"movementCost": 2,
+		//"overrideStats": true,
+		"unbuildable": true,
+		"defenceBonus": 0.25,
+		"occursOn": ["Cave Zone","Brittle Rock"],
+		"uniques": [
+		"Rough terrain",
+		"Vegetation",
+		"Provides a one-time bonus of [+30 Production] to the closest city when cut down <(modified by game speed)>",
+		"Blocks line-of-sight from tiles at same elevation",
+					"[25]% Chance to be destroyed by nukes",
+					
+					"A Region can not contain more [Mushroom Forest] tiles than [Gemstone Grove] tiles",
+					"Considered [Desirable] when determining start locations",
+					"Considered [Production] when determining start locations",
+					
+					"Every [39] tiles with this terrain will receive a major deposit of a strategic resource.",
+					"Occurs in groups of [4] to [7] tiles",
+		],
+	},
+	
+	
+	
+	
+	
+	
+	
+	/*{
+		"name": "Mushroom Forest",
+		"type": "TerrainFeature",
+		"food": 2,
+		"movementCost": 2,
+		"overrideStats": true,
+		"unbuildable": true,
+		"defenceBonus": 0.25,
+		"occursOn": ["Cave Zone","Grassland"],
+		"uniques": [
+			"Rough terrain", "Vegetation",
+			"Blocks line-of-sight from tiles at same elevation",
+			"[25]% Chance to be destroyed by nukes",
+			"[-1] to Fertility for Map Generation",
+			"A Region is formed with at least [30]% [Mushroom Forest] tiles, with priority [2]",
+			"A Region is formed with at least [35]% [Mushroom Forest] tiles and [Forest] tiles, with priority [2]",
+			"A Region can not contain more [Forest] tiles than [Mushroom Forest] tiles",
+			"Considered [Food] when determining start locations <in all except [Grassland] Regions>",
+			"Considered [Desirable] when determining start locations <in all except [Grassland] Regions>",
+			"Every [33] tiles with this terrain will receive a major deposit of a strategic resource."
+		]
+	},*/
+	
+
+
+
+	
+	
+	
+	
+	
+	
+	
+	
+]

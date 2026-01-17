@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Civilian",
+        "movementType": "Land"
+        "uniques": [
+        
+                   ]
+    },
+    {
+        "name": "March",
+        "movementType": "Land"
+        "uniques": [
+        
+                   ]
+    },
+    {
+        "name": "Mobile",
+        "movementType": "Land"
+        "uniques": [
+        
+                   ]
+    },
+    {
+        "name": "Artillery",
+        "movementType": "Land"
+        "uniques": [
+        
+                   ]
+    },
+    {
+        "name": "Nuclear",
+        "movementType": "Air"
+        "uniques": [
+        
+                   ]
+    },
+    {
+        "name": "Vessel",
+        "movementType": "Water"
+        "uniques": [
+        
+                   ]
+    },
+    
+    
+    
+]

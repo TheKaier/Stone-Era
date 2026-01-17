@@ -1,0 +1,104 @@
+{
+    "name": "Global uniques",
+    "uniques": [
+        //"[-100]% unhappiness from the number of cities",//城市不扣快乐
+        //"[-100]% Unhappiness from [Population] [in all cities]",//人口不扣快乐
+        "[-1 Happiness] for every known Natural Wonder",//发现奇观不加快乐
+        //"[-4] Happiness from each type of luxury resource",//奢侈品不加快乐
+		"[-1 Science] per [2] population [in all cities]",//取消人头瓶
+		//"[-85]% Strength for cities <when attacking>",//取消初始城市攻击
+        //"[-100]% maintenance costs",//单位维护费修正
+        "[-1 Gold] from every [River]",//删除河流给钱
+        "[-100]% [Gold] from Trade Routes",//取消贸易路线产出
+        "[-100]% Golden Age length",//取消黄金时代
+        "[-100]% Culture cost of adopting new Policies",
+        //"[+99999]% Culture cost of natural border growth [in all cities]",
+        
+        "Land units may cross [Rock] tiles after the first [Drill Vehicle] is earned",
+        "Land units may cross [Rock] tiles after the first [Rock-Crushing Cannon] is earned",
+        
+        "Land units may cross [Brittle Rock] tiles after the first [Rock-Crushing Cannon] is earned",
+        "Land units may cross [Brittle Rock] tiles after the first [Drill Vehicle] is earned",
+    "Land units may cross [Brittle Rock] tiles after the first [Rock Crusher] is earned",
+        
+        
+        "[-25]% growth [in all cities] <when between [-5] and [-1] [Happiness]>",
+        "[-50]% growth [in all cities] <when between [-10] and [-6] [Happiness]>",
+        "[-25]% growth [in all cities] <when between [-15] and [-11] [Happiness]>",
+        "Nullifies Growth [in all cities] <when below [-16] [Happiness]>",
+        "[-25]% [Production] [in all cities] <when below [-10] [Happiness]>",
+        "[-25]% [Production] [in all cities] <when below [-15] [Happiness]>",
+        "[-33]% Strength <for [All] units> <when below [-10] [Happiness]>",
+        "Cannot build [Settler] units <when below [-10] [Happiness]>",
+        "Rebel units may spawn <when below [-15] [Happiness]>",
+        //Tag
+        "Light",
+        "Heavy",
+        "Mobile",
+        "March",
+        "Artillery",
+        "Loose",
+        "Dense",
+        "Conscript",
+        "Regular",
+        "Elite",
+        "Vessel" 
+        //轻型，重型，机动，行军，器械，松散，密集，征召，常备，精英，船只
+        "Vast",//广阔
+        "Wide",//宽阔
+        "Narrow",//狭窄
+        
+        
+        
+        
+        
+        
+        "Adopt [Volunteer Military System]",
+        "Adopt [Withdraw From Combat]",
+        
+        
+        
+        //"Adopt [Volunteer Military System] <when above [0] [Happiness]> <when not at war> <for [AI player] Civilizations> <upon turn end>",
+        //"Adopt [Conscription System] <when between [-5] and [-1] [Happiness]> <for [AI player] Civilizations> <upon turn end>",
+        //"Adopt [Compulsory Conscription System] <when below [-6] [Happiness]> <when at war> <for [AI player] Civilizations> <upon turn end>",
+        
+        "Adopt [Go Into Action] <when at war> <for [AI player] Civilizations> <upon turn end>",
+        
+        "Adopt [Withdraw From Combat] <when not at war> <for [AI player] Civilizations> <upon turn end>",
+        
+        //"Instantly consumes [1] [Reserve Forces] <for every [1] [Reserve Forces]> <when number of [Reserve Forces] is less than [Reserve Max]>",
+        //<when at war>
+    //<when not at war>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    ],
+    "unitUniques": [
+    "[This Unit] heals [5] HP <upon turn end> <when stacked with a [Witch Doctor] unit>",
+    "[This Unit] heals [10] HP <upon turn end> <when stacked with a [Medical Corps] unit>",
+    "[This Unit] gains [1] XP <upon turn end> <when stacked with a [Martial Officer] unit>"
+    
+    
+    
+    //"Land units may cross [Rock] tiles after the first [Settler] is earned <for [All] units>",
+    //"Land units may cross [Brittle Rock] tiles after the first [Settler] is earned <for [All] units>",
+    
+    
+    
+    
+    
+    
+    
+    ]
+}

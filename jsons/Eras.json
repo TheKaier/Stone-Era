@@ -1,0 +1,68 @@
+[
+
+    {
+        "name": "Remote",
+        "researchAgreementCost": 100,
+        "startingSettlerCount": 1,
+        "startingWorkerCount": 0,
+        "startingMilitaryUnitCount": 1,
+        "startingMilitaryUnit": "Warrior",
+        "settlerPopulation": 1,
+        "baseUnitBuyCost": 0,
+        "embarkDefense": 3,
+        "startPercent": 0,
+        //"citySound": "cityAncient",
+        "iconRGB": [255, 87, 35]
+    },
+    {
+        "name": "Ancient",
+        "researchAgreementCost": 100,
+        "startingSettlerCount": 1,
+        "startingWorkerCount": 0,
+        "startingMilitaryUnitCount": 1,
+        "startingMilitaryUnit": "Warrior",
+        "settlerPopulation": 1,
+        "baseUnitBuyCost": 0,
+        "embarkDefense": 3,
+        "startPercent": 0,
+        //"citySound": "cityAncient",
+        "iconRGB": [255, 87, 35]
+    },
+    {
+        "name": "Medieval",
+        "researchAgreementCost": 100,
+        "startingSettlerCount": 1,
+        "startingWorkerCount": 0,
+        "startingMilitaryUnitCount": 1,
+        "startingMilitaryUnit": "Warrior",
+        "settlerPopulation": 1,
+        "baseUnitBuyCost": 0,
+        "embarkDefense": 3,
+        "startPercent": 0,
+        //"citySound": "cityAncient",
+        "iconRGB": [255, 87, 35]
+    },
+    {
+        "name": "Modern",
+        "researchAgreementCost": 100,
+        "startingSettlerCount": 1,
+        "startingWorkerCount": 0,
+        "startingMilitaryUnitCount": 1,
+        "startingMilitaryUnit": "Settler",
+        "settlerPopulation": 1,
+        "baseUnitBuyCost": 0,
+        "embarkDefense": 3,
+        "startPercent": 0,
+        //"citySound": "cityAncient",
+        "iconRGB": [255, 87, 35]
+    },
+    
+]
+/*
+Remote = 太古
+Ancient = 远古
+Medieval = 中古
+Modern = 现代
+
+
+*/

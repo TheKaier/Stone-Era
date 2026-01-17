@@ -1,0 +1,689 @@
+[
+    {
+		"name": "Leader's Palace",
+		"isNationalWonder": true,
+		"production": 3,
+		"gold": 7,
+		"science": 5,
+		"culture": 1,
+		"cityStrength": 5,
+		"cost": 1,
+		"uniques": [
+		"Indicates the capital city",
+
+		
+		
+		]
+	},
+	
+	
+	{
+	"name": "Recruitment Exemption",//
+	"cost": 30,
+	"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Metallurgy",
+	"uniques": [
+	    "Only available <in cities with a [Training Reserve]> <hidden from users>",
+        "Remove [Training Reserve] [in this city]",
+          ]
+    },
+	{
+	"name": "Training Reserve",//训练预备役
+	"cost": 0,
+	"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Metallurgy",
+	"uniques": [
+	    "Unavailable <in cities with a [Recruitment Exemption]> <hidden from users>",
+	    "Automatically built in all cities where it is buildable",
+	    "Can only be built <in [in all non-occupied cities] cities>",
+        //"Provides [1] [Reserve Forces]",
+        //"Provides [1] [Reserve Forces] <in cities with a [Barracks]>",
+        //"Provides [1] [Reserve Forces] <in cities with a [Ordnance Institute]>",
+        //"Provides [1] [Reserve Forces] <in cities with a [Staff Office]>",
+        "[-1 Gold] per [1] population [in this city] <when number of [Reserve Forces] is less than [Reserve Max]>",
+        //人口提供速度，预备役维持扣文化
+        "Provides [1] [Reserve Forces] <in cities with at least [1] [Population]> <when number of [Reserve Forces] is less than [Reserve Max]> <hidden from users>",
+		"Provides [1] [Reserve Forces] <in cities with at least [2] [Population]> <when number of [Reserve Forces] is less than [Reserve Max]> <hidden from users>",
+		"Provides [1] [Reserve Forces] <in cities with at least [3] [Population]> <when number of [Reserve Forces] is less than [Reserve Max]> <hidden from users>",
+		"Provides [1] [Reserve Forces] <in cities with at least [4] [Population]> <when number of [Reserve Forces] is less than [Reserve Max]> <hidden from users>",
+		"Provides [1] [Reserve Forces] <in cities with at least [5] [Population]> <when number of [Reserve Forces] is less than [Reserve Max]> <in cities with a [Barracks]> <hidden from users>",
+		"Provides [1] [Reserve Forces] <in cities with at least [6] [Population]> <when number of [Reserve Forces] is less than [Reserve Max]> <in cities with a [Barracks]> <hidden from users>",
+		"Provides [1] [Reserve Forces] <in cities with at least [7] [Population]> <in cities with a [Ordnance Institute]> <when number of [Reserve Forces] is less than [Reserve Max]> <hidden from users>",
+		"Provides [1] [Reserve Forces] <in cities with at least [8] [Population]> <in cities with a [Ordnance Institute]> <when number of [Reserve Forces] is less than [Reserve Max]> <hidden from users>",
+		"Provides [1] [Reserve Forces] <in cities with at least [9] [Population]> <when number of [Reserve Forces] is less than [Reserve Max]> <hidden from users>",
+		"Provides [1] [Reserve Forces] <in cities with at least [10] [Population]> <in cities with a [Staff Office]> <when number of [Reserve Forces] is less than [Reserve Max]> <hidden from users>",
+          ]
+    },
+	
+	
+	
+	/*Volunteer Military System = 志愿兵役制
+Conscription System = 义务兵役制
+Compulsory Conscription System = 强制兵役制
+Training Reserve = 训练预备役
+Recruitment Exemption = 征召豁免
+Reserve Forces = 预备役*/
+	
+	
+	//"production": 3,
+	//"gold": 7,
+	//"science": 5,
+	//"culture": 1,
+//Plant = 植物
+//Animal = 动物
+//Hunting Line = 捕猎系
+//Soil Tilling Line = 培土系
+//Rock Breaking Line = 碎岩系
+
+
+
+
+
+{
+	"name": "Campfire",
+	"cost": 30,
+	"culture": 1,
+	"maintenance": 1,
+	//"requiredBuilding": "",
+	//"requiredTech": "Occultism",
+	"uniques": [
+        "[+1 Food] [in this city] <after discovering [Agriculture]>",
+        "[+1 Production] [in this city] <after discovering [Mining]>",
+        
+          ]
+    },
+    {
+	"name": "Hunter's Camp",
+	"cost": 40,
+	"production": 1,
+	"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Hunting",
+	"uniques": [
+        "[+1 Food] from [{improved} {Hunting Line}] tiles [in this city]",
+        
+          ]
+    },
+    {
+	"name": "Granary",//粮仓
+	"cost": 40,
+	"food": 2,
+	"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Soil Tilling",
+	"uniques": [
+        "[+1 Food] from [{improved} {Soil Tilling Line}] tiles [in this city]",
+        
+        
+          ]
+    },
+    {
+	"name": "Rock Mural",
+	"cost": 40,
+	"culture": 1,
+	"faith": 1,
+	"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Writing",
+	"uniques": [
+        "[+1 Science] per [2] population [in this city]",
+        
+        
+          ]
+    },
+    {
+	"name": "Miner's Camp",
+	"cost": 40,
+	"production": 1,
+	"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Rock Breaking",
+	"uniques": [
+        "[+1 Production] from [{improved} {Rock Breaking Line}] tiles [in this city]",
+        
+        
+          ]
+    },
+    {
+	"name": "Animal Pen",//兽栏
+	"cost": 50,
+	"production": 1,
+	"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Animal Domestication",
+	"uniques": [
+        "[+1 Production] from [{improved} {Animal Line}] tiles [in this city]",
+        "Comment [Provides [War Spider] from improved [Meat Spider]]",
+        "Comment [Provides [War Spider] from improved [Thick-Shelled Spider]]",
+        "Comment [Provides [Rock Worm] from improved [Giant Rock Worm]]",
+        "Comment [Provides [Rock Worm] from improved [Golden Rock Worm]]",
+        
+        
+          ]
+    },
+    {
+	"name": "Watermill",
+	"cost": 50,
+	"food": 2,
+	"gold": 2,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Agriculture",
+	"uniques": [
+        "Must be on [River]",
+        "[+1 Food, -1 Gold] from [Rubble Farm] tiles [in this city] <with [2] to [6] neighboring [Rubble Farm] tiles>",
+        
+          ]
+    },
+    {
+	"name": "Earth God Statue",
+	"isWonder": true,
+	"culture": 3,
+	"cost": 150,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Agriculture",
+	"uniques": [
+        "Gain a free [Granary] [in this city]",
+        "[+10]% [Food] [in all cities]",
+        "[+1 Gold] from [Rubble Farm] tiles [in this city]",
+          ]
+    },
+    {
+	"name": "Tri-Colored Rock Wall",
+	"isWonder": true,
+	"culture": 3,
+	"science": 3,
+	"cost": 150,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Mineralogy",
+	"uniques": [
+	    "Gain a free [Rock Mural] [in this city]",
+        "Free Technology",
+        "[+1 Science] from every [Rock Mural]",
+        "[+1 Culture] from [Quarry] tiles [in this city]",
+        "[+1 Culture] from [Mine] tiles [in this city]",
+          ]
+    },
+    {
+	"name": "Barracks",
+	"cost": 50,
+	"culture": 1,
+	"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Wheel",
+	"uniques": [
+        "New [Military] units start with [15] XP [in this city]",
+        "All newly-trained [Land] units [in this city] receive the [[Training] I] promotion",
+        "Provides [15] [Reserve Max]",
+		"Destroyed when the city is captured",
+        
+        
+          ]
+    },
+    {
+	"name": "Stonemason's Workshop",
+	"cost": 50,
+	"production": 1,
+	"happiness": 2,
+	"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Mining",
+	"uniques": [
+        "[+1 Production] from [Rock Line] tiles [in this city]",
+        "Comment [Provides [Gem] from [Gem Workshop]]",
+        "Comment [Provides [Large Stalactite] from [Stalactite Workshop]]",
+        
+          ]
+    },
+    {
+	"name": "War God Statue",
+	"isWonder": true,
+	"culture": 3,
+	"science": 3,
+	"cost": 150,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Mining",
+	"uniques": [
+        "New [Military] units start with [5] XP [in all cities]",
+        "All newly-trained [Land] units [in this city] receive the [Momentum] promotion",
+        "[+10]% Production when constructing [Military] units [in all cities]",
+        "[+1 Culture] from every [Barracks]",
+          ]
+    },
+    {
+	"name": "Arena",//斗兽场
+	"cost": 75,
+	"happiness": 2,
+	"maintenance": 2,
+	"requiredBuilding": "Animal Pen",
+	"requiredNearbyImprovedResources": ["Meat Spider","Thick-Shelled Spider","Giant Rock Worm","Golden Rock Worm"],
+	"requiredTech": "Animal Whispering",
+	"uniques": [
+        "[+1 Gold] from [Hunting Line] tiles [in this city]",
+        "Comment [Provides [War Spider] from improved [Meat Spider]]",
+        "Comment [Provides [War Spider] from improved [Thick-Shelled Spider]]",
+        "Comment [Provides [Rock Worm] from improved [Giant Rock Worm]]",
+        "Comment [Provides [Rock Worm] from improved [Golden Rock Worm]]",
+        
+        
+          ]
+    },
+    {
+	"name": "Wilderness God Statue",
+	"isWonder": true,
+	"culture": 3,
+	"cost": 200,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Animal Whispering",
+	"uniques": [
+        "All newly-trained [Land] units [in this city] receive the [Son of the Wilds] promotion",
+        "[-20]% Culture cost of natural border growth [in all cities]",
+        "[+1 Happiness] from every [Arena]",
+        "Gain a free [Arena] [in this city]",
+          ]
+    },
+    {
+	"name": "Alchemy Room",
+	"cost": 75,
+	"happiness": 2,
+	"maintenance": 2,
+	"requiredBuilding": "Granary",
+	"requiredTech": "Botany",
+	"uniques": [
+        "[+1 Gold] from [Plant Line] tiles [in this city]",
+        "[+15]% growth [in this city]",
+        "All newly-trained [Land] units [in this city] receive the [Convalescence] promotion",
+        
+          ]
+    },
+    {
+	"name": "Plant God Statue",
+	"isWonder": true,
+	"culture": 3,
+	"cost": 200,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Botany",
+	"uniques": [
+        "[+1 Food, +1 Gold] from [Plant Line] tiles [in this city]",
+        "[+10]% [Food] [in all cities]",
+        "[+1 Culture] from every [Alchemy Room]",
+        "Gain a free [Alchemy Room] [in this city]",
+          ]
+    },
+    {
+	"name": "Furnace",//熔炉
+	"cost": 75,
+	"production": 2,
+	"maintenance": 2,
+	"requiredBuilding": "Miner's Camp",
+	"requiredTech": "Metallurgy",
+	"uniques": [
+        "[+10]% [Production] [in this city]",
+        "[+1 Production] from [Metal] tiles [in this city]",
+        
+          ]
+    },
+    {
+	"name": "City Wall",//城墙
+	"cost": 75,
+	"culture": 1,
+	"maintenance": 1,
+	"cityStrength": 5,
+	"cityHealth": 50,
+	//"requiredBuilding": "",
+	"requiredTech": "Engineering",
+	"uniques": [
+        "Destroyed when the city is captured",
+        
+        
+          ]
+    },
+    {
+	"name": "Ordnance Institute",//军械所
+	"cost": 75,
+	"culture": 1,
+	"maintenance": 2,
+	"requiredBuilding": "Barracks",
+	"requiredTech": "Engineering",
+	"uniques": [
+        "New [Military] units start with [15] XP [in this city]",
+        "All newly-trained [Land] units [in this city] receive the [[Training] II] promotion",
+		"[+5]% Production when constructing [Military] units [in this city]",
+		"Provides [15] [Reserve Max]",
+        "Destroyed when the city is captured",
+        
+          ]
+    },
+    //{
+	//"name": "Sub-City",
+	//"cost": 30,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	//"requiredTech": "Occultism",
+	//"uniques": [
+    //    
+    //    
+    //    
+    //      ]
+    //},
+    {
+	"name": "Circular Plaza",
+	"cost": 100,
+	"culture": 2,
+	"faith": 2,
+	"maintenance": 2,
+	"requiredBuilding": "Rock Mural",
+	"requiredTech": "Philosophy",
+	"uniques": [
+        
+        
+        
+          ]
+    },
+    {
+	"name": "Hall of Deliberation",
+	"cost": 100,
+	"science": 3,
+	"maintenance": 2,
+	"requiredBuilding": "Rock Mural",
+	"requiredTech": "Philosophy",
+	"uniques": [
+        "[+25]% [Science] [in this city]",
+        
+        
+          ]
+    },
+    {
+	"name": "Thought God Statue",
+	"isWonder": true,
+	"culture": 3,
+	"science": 3,
+	"faith": 3,
+	"cost": 200,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Philosophy",
+	"uniques": [
+        "[+15]% [Science] [in all cities]",
+        "[+15]% [Culture] [in all cities]",
+        "[+1 Faith] from every [Circular Plaza]",
+        "[+1 Happiness] from every [Hall of Deliberation]",
+          ]
+    },
+    {
+	"name": "Market",//市场
+	"cost": 100,
+	"gold": 4,
+	//"maintenance": 1,
+	"requiredBuilding": "Campfire",
+	"requiredTech": "Currency",
+	"uniques": [
+        "[+1 Gold] from [Luxury Resource] tiles [in this city]",
+        "[+25]% [Gold] [in this city]",
+        
+          ]
+    },
+    {
+	"name": "Mint",//铸币
+	"cost": 100,
+	"gold": 2,
+	//"maintenance": 2,
+	"requiredBuilding": "Furnace",
+	"requiredTech": "Currency",
+	"uniques": [
+        "[+2 Gold] from [Metal] tiles [in this city]",
+        
+          ]
+    },
+    {
+	"name": "Cave Trade Network",//洞穴贸易网
+	"isWonder": true,
+	"culture": 3,
+	"gold": 6,
+	"cost": 200,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Currency",
+	"uniques": [
+	    "[+25]% [Gold] [in all cities]",
+        "[+25]% [Gold] from Trade Routes",
+        "[+1 Gold] from every [Market]",
+        "[+1 Gold] from every [Mint]",
+        
+          ]
+    },
+    {
+	"name": "Workshop",//工坊
+	"cost": 100,
+	"production": 3,
+	"maintenance": 2,
+	"requiredBuilding": "Furnace",
+	"requiredTech": "Metal Casting",
+	"uniques": [
+        "[+15]% [Production] [in this city]",
+        
+        
+          ]
+    },
+    {
+	"name": "Great Blast Furnace",//大高炉
+	"isWonder": true,
+	"culture": 3,
+	"production": 6,
+	"cost": 200,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Metal Casting",
+	"uniques": [
+        "[+10]% [Production] [in all cities]",
+        "Gain a free [Furnace] [in this city]",
+        
+          ]
+    },
+    {
+	"name": "Aqueduct",//引水渠
+	"cost": 100,
+	"food": 2,
+	"maintenance": 2,
+	"requiredBuilding": "Granary",
+	"requiredTech": "Machinery",
+	"uniques": [
+        "[30]% Food is carried over after population increases [in this city]",
+        "[+15]% growth [in this city]",
+        
+          ]
+    },
+    {
+	"name": "Staff Office",//参谋所
+	"cost": 100,
+	"culture": 1,
+	"maintenance": 2,
+	"requiredBuilding": "Ordnance Institute",
+	"requiredTech": "Machinery",
+	"uniques": [
+        "New [Military] units start with [10] XP [in this city]",
+        "All newly-trained [Land] units [in this city] receive the [[Training] III] promotion",
+		"[+5]% Production when constructing [Military] units [in this city]",
+		"Provides [15] [Reserve Max]",
+        "Destroyed when the city is captured",
+        
+        
+          ]
+    },
+    {
+	"name": "Light God Statue",
+	"isWonder": true,
+	"culture": 3,
+	"cost": 300,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Theology",
+	"uniques": [
+	    "Comment [If [Dark God Statue] is not built by any city the following effect is doubled]",
+	    "Comment [[+15]% [Science] [in all cities]]",
+	    "Comment [[+15]% [Gold] [in all cities]]",
+	    "Comment [[+1 Gold] [in all cities]]",
+	    
+        "[+30]% [Science] [in all cities] <hidden from users>",
+        "[+30]% [Gold] [in all cities] <hidden from users>",
+        "[+2 Gold] [in all cities] <hidden from users>",
+        "[-15]% [Science] [in all cities] <if [Dark God Statue] is constructed by anybody> <hidden from users>",
+        "[-15]% [Gold] [in all cities] <if [Dark God Statue] is constructed by anybody> <hidden from users>",
+        "[-1 Gold] [in all cities] <if [Dark God Statue] is constructed by anybody> <hidden from users>",
+        
+        
+        
+          ]
+    },
+    {
+	"name": "Dark God Statue",
+	"isWonder": true,
+	"culture": 3,
+	"cost": 300,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Theology",
+	"uniques": [
+        "Comment [If [Light God Statue] is not built by any city the following effect is doubled]",
+	    "Comment [[+15]% [Culture] [in all cities]]",
+	    "Comment [[+15]% [Production] [in all cities]]",
+	    "Comment [[+1 Faith] [in all cities]]",
+	    
+        "[+30]% [Culture] [in all cities] <hidden from users>",
+        "[+30]% [Production] [in all cities] <hidden from users>",
+        "[+2 Faith] [in all cities] <hidden from users>",
+        "[-15]% [Culture] [in all cities] <if [Light God Statue] is constructed by anybody> <hidden from users>",
+        "[-15]% [Production] [in all cities] <if [Light God Statue] is constructed by anybody> <hidden from users>",
+        "[-1 Faith] [in all cities] <if [Light God Statue] is constructed by anybody> <hidden from users>",
+        
+        
+          ]
+    },
+    //{
+	//"name": "Temple",
+	//"cost": 30,
+	//"maintenance": 1,
+	////"requiredBuilding": "",
+	//"requiredTech": "Theology",
+	//"uniques": [
+    //    
+    //    
+    //    
+    //      ]
+    //},
+    //{
+	//"name": "Pantheon",
+	//"cost": 30,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	//"requiredTech": "Occultism",
+	//"uniques": [
+    //    
+    //    
+    //    
+    //      ]
+    //},
+    {
+	"name": "Theater",
+	"cost": 120,
+	"happiness": 3,
+	//"maintenance": 3,
+	"requiredBuilding": "Market",
+	"requiredTech": "Commerce",
+	"uniques": [
+        "[+1 Gold] per [3] population [in this city]",
+        
+        
+          ]
+    },
+    {
+	"name": "Frontier Stone",
+	"isWonder": true,
+	"culture": 9,
+	"cost": 300,
+	//"maintenance": 1,
+	//"requiredBuilding": "",
+	"requiredTech": "Commerce",
+	"uniques": [
+        "[+1 Culture, +1 Happiness] per [5] population [in all cities]",
+        "[-20]% Culture cost of natural border growth [in all cities]",
+        
+          ]
+    },
+    //{
+	//"name": "Caravanserai",
+	//"cost": 120,
+	//"maintenance": 3,
+	//"requiredBuilding": "",
+	//"requiredTech": "Occultism",
+	//"uniques": [
+    //    
+    //    
+    //    
+    //      ]
+    //},
+    {
+	"name": "Lighthouse",//灯塔
+	"cost": 120,
+	"maintenance": 3,
+	//"requiredBuilding": "",
+	"requiredTech": "Shipbuilding",
+	"uniques": [
+        "Must be next to [Underground Sea]",
+		"[+1 Food] from [Underground Sea] tiles [in this city]",
+		"[+1 Food] from [Aquatic Line] tiles [in this city]",
+        "[+5]% Production when constructing [Vessel] units [in this city]",
+        
+          ]
+    },
+    {
+	"name": "Harbor",//港口
+	"cost": 120,
+	"maintenance": 3,
+	//"requiredBuilding": "",
+	"requiredTech": "Shipbuilding",
+	"uniques": [
+	    "Must be next to [Underground Sea]",
+        "[+1 Production, +1 Gold] from [Aquatic Line] tiles [in this city]",
+        "Connects trade routes over water",
+        
+          ]
+    },
+    {
+	"name": "Waterway Beacon",
+	"cost": 150,
+	"food": 3,
+	"maintenance": 3,
+	"requiredBuilding": "Lighthouse",
+	"requiredTech": "Compass",
+	"uniques": [
+        "Must be next to [Underground Sea]",
+        "[+1 Food, +1 Culture] from [Aquatic Line] tiles [in this city]",
+        
+        
+          ]
+    },
+    {
+	"name": "Shipyard",
+	"cost": 150,
+	"production": 3,
+	"maintenance": 3,
+	"requiredBuilding": "Harbor",
+	"requiredTech": "Compass",
+	"uniques": [
+        "[+15]% Production when constructing [Vessel] units [in this city]",
+        
+        
+          ]
+    },
+    
+    
+    
+]

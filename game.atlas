@@ -1,0 +1,349 @@
+
+game.png
+size: 2048, 256
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+ImprovementIcons/Cheval-de-frise
+  rotate: false
+  xy: 1676, 176
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Black-Gold Rat
+  rotate: false
+  xy: 1388, 176
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Blind Fish
+  rotate: false
+  xy: 508, 40
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Burrowing Rat
+  rotate: false
+  xy: 1532, 176
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Crystal Crab
+  rotate: false
+  xy: 796, 40
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Earthenrock Fruit
+  rotate: false
+  xy: 1748, 176
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Giant Rock Worm
+  rotate: false
+  xy: 1892, 176
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Glimmer Fish
+  rotate: false
+  xy: 1964, 176
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Glow Algae
+  rotate: false
+  xy: 1388, 104
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Glow Berry
+  rotate: false
+  xy: 1460, 104
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Gold-Crush Algae
+  rotate: false
+  xy: 1532, 104
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Golden Rock Worm
+  rotate: false
+  xy: 1604, 104
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Golden-Horned Deer
+  rotate: false
+  xy: 1676, 104
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Meat Spider
+  rotate: false
+  xy: 1820, 104
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Softshell Crab
+  rotate: false
+  xy: 1028, 68
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Thick-Shelled Spider
+  rotate: false
+  xy: 1172, 68
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/War Spider
+  rotate: false
+  xy: 820, 112
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ResourceIcons/Whiteleaf Wheat
+  rotate: false
+  xy: 1388, 32
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ResourceIcons/Yellow Rock Deer
+  rotate: false
+  xy: 1460, 32
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/1765550161995
+  rotate: false
+  xy: 436, 40
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Brittle Rock
+  rotate: false
+  xy: 1460, 176
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Brittle Rock2
+  rotate: false
+  xy: 580, 40
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Cave Zone
+  rotate: false
+  xy: 652, 40
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Cave Zone2
+  rotate: false
+  xy: 1604, 176
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Cave Zone3
+  rotate: false
+  xy: 724, 40
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Gemstone Grove
+  rotate: false
+  xy: 868, 40
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Gemstone Grove2
+  rotate: false
+  xy: 1820, 176
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Magma Lake
+  rotate: false
+  xy: 1748, 104
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Mossy Ground
+  rotate: false
+  xy: 1892, 104
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Mushroom Forest
+  rotate: false
+  xy: 1964, 104
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Rock
+  rotate: false
+  xy: 956, 68
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Stalactite Cluster
+  rotate: false
+  xy: 1100, 68
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Underground Wasteland
+  rotate: false
+  xy: 1244, 68
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Underground Wasteland2
+  rotate: false
+  xy: 1316, 68
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/Armored Crossbowman
+  rotate: false
+  xy: 4, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Blue Crystal Swordsman
+  rotate: false
+  xy: 4, 112
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+UnitIcons/Crimson Gold Swordsman
+  rotate: false
+  xy: 140, 112
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+UnitIcons/Crystal Spearman
+  rotate: false
+  xy: 276, 112
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+UnitIcons/Crystal Swordsman
+  rotate: false
+  xy: 956, 140
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Drill Vehicle
+  rotate: false
+  xy: 112, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Early Swordsman
+  rotate: false
+  xy: 1064, 140
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Gold Jade Swordsman
+  rotate: false
+  xy: 412, 112
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+UnitIcons/Rock Crusher
+  rotate: false
+  xy: 220, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Rock Spearman
+  rotate: false
+  xy: 1172, 140
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Rock-Crushing Cannon
+  rotate: false
+  xy: 328, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Spear-Launcher Chariot
+  rotate: false
+  xy: 548, 112
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+UnitIcons/Spider Rider
+  rotate: false
+  xy: 684, 112
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Web Bind
+  rotate: false
+  xy: 684, 112
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+UnitIcons/Stone Chariot
+  rotate: false
+  xy: 1280, 140
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,272 @@
+[
+	
+	
+	{
+		"name": "Remove Gemstone Grove",
+		"turnsToBuild": 7,
+		"techRequired": "Mineralogy",
+		"uniques": ["Can be built outside your borders", ]
+	},
+	{
+		"name": "Remove Mushroom Forest",
+		"turnsToBuild": 7,
+		"techRequired": "Botany",
+		"uniques": ["Can be built outside your borders", ]
+	},
+	{
+		"name": "Remove Stalactite Cluster",
+		"turnsToBuild": 7,
+		"techRequired": "Engineering",
+		"uniques": ["Can be built outside your borders", ]
+	},
+	
+	
+	
+	
+	
+	
+	
+	
+	{
+		"name": "Road",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"turnsToBuild": 3,
+		"techRequired": "Machinery",
+		"uniques": [
+		"Can be built outside your borders",
+		],
+		"shortcutKey": "R",
+        
+	},
+	{
+		"name": "Remove Road",
+		"turnsToBuild": 3,
+		"uniques": ["Can be built outside your borders"]
+	},
+	//{
+	//	"name": "Remove Railroad",
+	//	"turnsToBuild": 3,
+	//	"uniques": ["Can be built outside your borders"]
+	//},
+	/*{
+		"name": "Railroad",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"turnsToBuild": 3,
+		"techRequired": "Tech.Electricity",
+		"uniques": [
+		"Can be built outside your borders",
+		],
+		"shortcutKey": "R",
+        "civilopediaText": [{"text":"Reduces movement cost to ⅒ if the other tile also has a Railroad"}]
+	},*/
+
+	// Removals
+	// Any improvement that starts with 'Remove ' is automatically changed into
+	// the improvement that removes the terrainfeature after it.
+	{
+		"name": "Cancel improvement order",
+		"uniques": ["Can be built outside your borders"],
+		"shortcutKey": "."
+	},
+    // Purely for turnsToBuild and civilopediaText. Unbuildable so it doesn't show in ImprovementPicker
+    {
+        "name": "Repair",
+        "terrainsCanBeBuiltOn": ["Land"],
+        "turnsToBuild": 2,
+        "shortcutKey": "E",
+        "uniques": ["Unbuildable"],
+        "civilopediaText": [{"text":"Repairs a pillaged Improvement or Route"}]
+    },
+
+
+    // Great Person improvements
+
+	// Unbuildable improvements
+	{
+		"name": "Ancient ruins",//远古遗迹
+		"terrainsCanBeBuiltOn": ["Land"],
+		"uniques": ["Unpillagable", "Provides a random bonus when entered", 
+		"Unbuildable"
+		]
+	},
+	{
+		"name": "City ruins",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"uniques": ["Unpillagable", "Unbuildable", "Will be replaced by automated workers"],
+        "civilopediaText": [{"text":"A bleak reminder of the destruction wreaked by War"}]
+	},
+	{
+		"name": "City center",//市中心
+		"terrainsCanBeBuiltOn": ["Land"],
+		"uniques": [
+		"Ensures a minimum tile yield of [+2 Food, +2 Production]",
+            "Unpillagable", "Irremovable", "Unbuildable",
+            "Provides [1] [Cities point]",//提供拥有的城市数
+            
+            "Provides [15] [Reserve Size] <after discovering [Metallurgy]> <before discovering [Currency]>",
+            "Provides [30] [Reserve Size] <after discovering [Currency]> <before discovering [Commerce]>",
+            "Provides [50] [Reserve Size] <after discovering [Commerce]>",
+            
+            
+            
+            "Provides [30] [Reserve Max] <after adopting [Volunteer Military System]>",
+            "Provides [60] [Reserve Max] <after adopting [Conscription System]>",
+            "Provides [100] [Reserve Max] <after adopting [Compulsory Conscription System]>",
+            ],
+        "civilopediaText": [
+			{"text":"Marks the center of a city"},
+			{"text":"Appearance changes with the technological era of the owning civilization"}
+		]
+	},
+	{
+		"name": "Barbarian encampment",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"uniques": ["Unpillagable", "Unbuildable"],
+        "civilopediaText": [{"text":"Home to uncivilized barbarians, will spawn a hostile unit from time to time"}]
+	},
+	
+	
+	
+	
+	
+	
+	{
+		"name": "Rubble Farm",//碎石农场
+		"terrainsCanBeBuiltOn": ["Underground Wasteland"],
+		"techRequired": "Soil Tilling",
+		"food": 1,
+		"turnsToBuild": 7,
+		//"techRequired": "Mining",
+		"uniques": [
+		"Can also be built on tiles adjacent to fresh water",
+		"Pillaging this improvement yields approximately [+10 Gold]",
+		],
+	},
+	{
+		"name": "Quarry",//采石场
+		"terrainsCanBeBuiltOn": ["Underground Wasteland"],
+		"techRequired": "Rock Breaking",
+		"production": 1,
+		"turnsToBuild": 7,
+		//"techRequired": "Mining",
+		"uniques": [
+		
+		"Pillaging this improvement yields approximately [+10 Gold]",
+		],
+	},
+	{
+		"name": "Well",//水井
+		"terrainsCanBeBuiltOn": ["Underground Wasteland"],
+		"techRequired": "Agriculture",
+		"gold": 2,
+		"turnsToBuild": 7,
+		//"techRequired": "Mining",
+		"uniques": [
+		
+		"Pillaging this improvement yields approximately [+15 Gold]",
+		],
+	},
+	{
+		"name": "Mine",//矿井
+		"terrainsCanBeBuiltOn": ["Underground Wasteland","Cave Zone","Brittle Rock"],
+		"techRequired": "Mining",
+		"production": 1,
+		"turnsToBuild": 7,
+		//"techRequired": "Mining",
+		"uniques": [
+		"Can only be built to improve a resource",
+		"Pillaging this improvement yields approximately [+10 Gold]",
+		],
+	},
+	{
+		"name": "Pasture",//牧场
+		"terrainsCanBeBuiltOn": ["Underground Wasteland","Cave Zone","Brittle Rock"],
+		"techRequired": "Hunting",
+		//"production": 1,
+		"turnsToBuild": 7,
+		//"techRequired": "Mining",
+		"uniques": [
+		"Can only be built to improve a resource",
+		"Pillaging this improvement yields approximately [+10 Gold]",
+		],
+	},
+	{
+		"name": "Fishery",//渔场
+		"terrainsCanBeBuiltOn": ["Underground Sea"],
+		"techRequired": "Shipbuilding",
+		//"production": 1,
+		"turnsToBuild": 7,
+		//"techRequired": "Mining",
+		"uniques": [
+		"Can only be built to improve a resource",
+		"Pillaging this improvement yields approximately [+10 Gold]",
+		],
+	},
+	{
+		"name": "Gem Workshop",//宝石作坊
+		"terrainsCanBeBuiltOn": ["Gemstone Grove"],
+		"techRequired": "Mineralogy",
+		"production": 1,
+		"gold": 2,
+		"turnsToBuild": 7,
+		//"techRequired": "Mining",
+		"uniques": [
+		"Provides [1] [Gem] <in cities with a [Stonemason's Workshop]>",
+		"Pillaging this improvement yields approximately [+20 Gold]",
+		],
+	},
+	{
+		"name": "Mushroom Logging Site",//伐菇场
+		"terrainsCanBeBuiltOn": ["Mushroom Forest"],
+		"techRequired": "Botany",
+		"production": 2,
+		//"gold": 2,
+		"turnsToBuild": 7,
+		//"techRequired": "Mining",
+		"uniques": [
+		
+		"Pillaging this improvement yields approximately [+15 Gold]",
+		],
+	},
+	{
+		"name": "Stalactite Workshop",//钟乳石作坊
+		"terrainsCanBeBuiltOn": ["Stalactite Cluster"],
+		"techRequired": "Engineering",
+		"production": 2,
+		//"gold": 2,
+		"turnsToBuild": 7,
+		//"techRequired": "Mining",
+		"uniques": [
+		"Provides [1] [Large Stalactite] <in cities with a [Stonemason's Workshop]>",
+		"Pillaging this improvement yields approximately [+15 Gold]",
+		],
+	},
+	
+	
+/*
+Trench = 战壕
+Cheval-de-frise = 拒马
+Pit Trap = 陷沟
+	
+	
+	Underground Wasteland = 地下荒地
+ = 洞穴区
+Brittle Rock = 松脆岩石
+Rock = 岩石
+Underground Sea = 地下海
+Underground Lake = 地下湖
+Gemstone Grove = 宝石树林
+Mushroom Forest = 蘑菇林
+Stalactite Cluster = 石钟乳丛
+	
+	food
+	production
+	
+	gold
+	*/
+	
+	
+	
+	
+	
+]
